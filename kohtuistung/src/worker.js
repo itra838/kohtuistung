@@ -25,7 +25,8 @@ export default {
       const order = ['m', 'u', 's', 'y', 'a', 'e'];
       const cards = CARDS.slice().sort((a, b) => order.indexOf(a.cat) - order.indexOf(b.cat) || a.heat - b.heat || a.id - b.id)
         .map(c => ({ cat: c.cat, heat: c.heat, q: c.kind === 'confession' ? '„' + c.st + '“ ' + c.q : c.q, title: c.title || null, kind: c.kind || null }));
-      return new Response(JSON.stringify({ cats: CAT_NAMES, cards }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+      const packages = PACKAGES.filter(p => p.list.length).map(p => ({ name: p.name, theme: p.theme, list: p.list, hard: p.hard }));
+      return new Response(JSON.stringify({ cats: CAT_NAMES, cards, packages }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
     }
     return env.ASSETS.fetch(req);
   },

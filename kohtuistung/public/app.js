@@ -173,12 +173,13 @@ function effects() {
 }
 
 // ---------- vaated ----------
+const cardsLink = () => '<a class="cardslink" href="/kaardid"><span><b>Kõik kaardid</b><small>Lehitse küsimusi ja ülesandeid või prindi need välja ja mängi päris kaartidega.</small></span><span aria-hidden="true">→</span></a>';
 function vJoin() {
   const started = S && S.phase !== 'lobby';
   const offline = started ? S.players.filter(p => !p.online) : [];
   return '<div class="stack screen"><div class="hero">' + document.querySelector('.bar .emb').outerHTML + '<h1 class="big">Kohus <em>kogunes.</em></h1><p class="lead">' + (started ? 'Istung juba käib. Kui telefon sulgus, sisesta sama nimi ja saad oma koha tagasi.' : 'Sisesta oma nimi ja astu kohtusaali. Mängida saab 3–15 inimesega. Kui kõik on kohal, saab igaüks istungi alustada.') + '</p></div>' +
     '<form id="joinForm" class="stack"><label class="lbl" for="nameIn">Sinu nimi</label><input id="nameIn" maxlength="20" autocomplete="nickname" placeholder="Näiteks Mari" value="' + esc(draft || me.name || '') + '" required><button class="pri">Astu kohtusaali</button></form>' +
-    (offline.length ? '<p class="lbl">Eemal olevad mängijad</p><div class="chips">' + offline.map(p => '<button class="chip" style="width:auto" data-act="claim" data-name="' + esc(p.name) + '">' + av(p.id) + esc(p.name) + '</button>').join('') + '</div>' : '') + (started ? '' : guide() + deckList()) + '</div>';
+    (offline.length ? '<p class="lbl">Eemal olevad mängijad</p><div class="chips">' + offline.map(p => '<button class="chip" style="width:auto" data-act="claim" data-name="' + esc(p.name) + '">' + av(p.id) + esc(p.name) + '</button>').join('') + '</div>' : '') + cardsLink() + (started ? '' : guide() + deckList()) + '</div>';
 }
 
 function vLobby() {
@@ -188,7 +189,7 @@ function vLobby() {
     '<div class="chips">' + S.players.map(p => '<span class="chip ' + (p.online ? '' : 'off') + '">' + av(p.id) + esc(p.name) + (isMe(p.id) ? ' <span class="muted">(sina)</span>' : '') + (!p.online && !isMe(p.id) ? '<button class="ghost" data-act="kick" data-id="' + esc(p.id) + '" aria-label="Eemalda ' + esc(p.name) + '">Eemalda</button>' : '') + '</span>').join('') + '</div>' +
     '<button class="pri" data-act="start">Alusta istungit</button>' +
     (n < 3 ? '<p class="muted center">' + (n === 1 ? 'Üksi saab mängu proovida.' : 'Kahekesi saab proovida.') + ' Kõige parem on mängida vähemalt kolmekesi.</p>' : '') +
-    '<button class="ghost" data-act="leave" style="justify-self:center">Lahku kohtusaalist</button>' + guide() + deckList() + '</div>';
+    '<button class="ghost" data-act="leave" style="justify-self:center">Lahku kohtusaalist</button>' + cardsLink() + guide() + deckList() + '</div>';
 }
 
 const GUIDE = [
@@ -208,7 +209,7 @@ const CAT_NOTE = { m: 'Mida keegi möödunud aastal tegi.', u: 'Kes mida uuel aa
 function deckList() {
   if (!DECK) return '';
   const groups = Object.keys(DECK.cats).map(k => [k, DECK.cards.filter(x => x.cat === k)]).filter(g => g[1].length);
-  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena.</p>' +
+  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena. <a href="/kaardid" style="color:var(--gold);font-weight:700">Ava kaardid eraldi lehel ja prindi</a>.</p>' +
     groups.map(([k, list]) => '<div class="dgroup"><h3>' + esc(DECK.cats[k]) + ' <span>' + list.length + '</span></h3><p class="muted">' + CAT_NOTE[k] + '</p><ol>' +
       list.map(x => '<li class="dc ' + k + '">' + (x.title ? '<b>' + esc(x.title) + '</b>' : '') + '<span class="dq">' + esc(x.q) + '</span>' + (k === 'e' || k === 'a' ? '' : '<span class="dh">' + heat(x.heat) + '<em>' + x.heat + '/10</em></span>') + '</li>').join('') + '</ol></div>').join('') + '</section>';
 }

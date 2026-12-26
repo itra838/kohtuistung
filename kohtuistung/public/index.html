@@ -264,6 +264,10 @@ input[data-cs=len]::-moz-range-track{background:linear-gradient(90deg,var(--sky)
 .confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:fall 2.4s cubic-bezier(.25,.6,.45,1) both}
 @keyframes fall{to{transform:translate(var(--x),105vh) rotate(var(--r))}}
 .bar .tools{display:flex;gap:0}
+.cardslink{display:flex;align-items:center;gap:14px;justify-content:space-between;background:var(--white);color:var(--ink);border-radius:22px;padding:14px 18px;text-decoration:none;box-shadow:0 10px 26px #0004}
+.cardslink span:first-child{display:grid;gap:2px}.cardslink b{font-size:19px}.cardslink small{font-size:14px;color:var(--mute);line-height:1.35}
+.cardslink span:last-child{font:800 28px/1 var(--f);color:var(--blue)}
+dialog a.sec{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:999px;background:var(--mist);color:var(--ink);font-weight:700;text-decoration:none}
 .bar .who{white-space:nowrap}.bar .who .pos{display:block}
 .bar .ghost{padding:0 8px}
 </style>
@@ -276,7 +280,7 @@ input[data-cs=len]::-moz-range-track{background:linear-gradient(90deg,var(--sky)
   <span class="tools"><button class="ghost" id="muteBtn" aria-pressed="false">Heli</button><button class="ghost" id="menuBtn" aria-label="Reeglid ja menüü">Reeglid</button></span>
 </header>
 <div class="conn" id="conn" hidden>Ühendus kohtusaaliga katkes, ühendan uuesti…</div>
-<main id="app"><p class="muted center">Avan kohtusaali…</p></main>
+<main id="app"><p class="muted center">Avan kohtusaali…</p><p class="center" style="margin-top:16px"><a href="/kaardid" style="color:var(--gold);font-weight:700">Vaata kõiki kaarte</a></p></main>
 
 <dialog id="rules"><div class="in">
   <h2>Istungi kord</h2>
@@ -294,6 +298,7 @@ input[data-cs=len]::-moz-range-track{background:linear-gradient(90deg,var(--sky)
     <li>Lõpus selguvad <b>Õhtu Süüdlane</b>, <b>Kõige veenvam</b> ja <b>Õhtu au</b>.</li>
   </ul>
   <button class="pri" id="rulesClose">Selge</button>
+  <a class="sec" href="/kaardid" target="_blank" rel="noopener">Vaata kõiki kaarte</a>
   <button class="sec" id="endGame">Lõpeta istung ja alusta uut</button>
 </div></dialog>
 
