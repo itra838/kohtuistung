@@ -24,6 +24,8 @@ One shared courtroom (single room, no room codes) at kohtuistung.maxonoptics.wor
 - Task packages: Draamakool, Rahvuslik kohus, Füüsiline kohus, Seltskonnakohus, Segakohus. No messages, posts, calls, drinking or marks.
 - One right to silence per player.
 - Solo play allowed for testing.
+- Card game mode at /kaardimang, no accounts or shared room: either one phone passed around as an automatic deck (voting by pointing on the count of three), or a printable deck (A4, 63 × 88 mm, with backs, also as a ready PDF).
+- Every card and task has its own coat of arms. Icons are mapped in kaardi_ikoonid.mjs; after changing cards rerun it and kaardi_pdf.mjs.
 - Cloudflare Worker + Durable Object; static assets in public/.
 
 ## Brand Commitments

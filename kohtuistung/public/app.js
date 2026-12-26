@@ -173,7 +173,8 @@ function effects() {
 }
 
 // ---------- vaated ----------
-const cardsLink = () => '<a class="cardslink" href="/kaardid"><span><b>Kõik kaardid</b><small>Lehitse küsimusi ja ülesandeid või prindi need välja ja mängi päris kaartidega.</small></span><span aria-hidden="true">→</span></a>';
+const cardsLink = () => '<a class="cardslink" href="/kaardimang"><span><b>Mängi kaardimänguna</b><small>Üks telefon jagab kaarte või prindi päris pakk. Igaühel oma telefoni pole vaja.</small></span><span aria-hidden="true">→</span></a>' +
+  '<a class="cardslink" href="/kaardid"><span><b>Kõik kaardid</b><small>Lehitse küsimusi ja ülesandeid.</small></span><span aria-hidden="true">→</span></a>';
 function vJoin() {
   const started = S && S.phase !== 'lobby';
   const offline = started ? S.players.filter(p => !p.online) : [];
@@ -209,7 +210,7 @@ const CAT_NOTE = { m: 'Mida keegi möödunud aastal tegi.', u: 'Kes mida uuel aa
 function deckList() {
   if (!DECK) return '';
   const groups = Object.keys(DECK.cats).map(k => [k, DECK.cards.filter(x => x.cat === k)]).filter(g => g[1].length);
-  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena. <a href="/kaardid">Ava kaardid eraldi lehel ja prindi</a>.</p>' +
+  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena. <a href="/kaardid">Ava kaardid eraldi lehel</a>.</p>' +
     groups.map(([k, list]) => '<div class="dgroup"><h3>' + esc(DECK.cats[k]) + ' <span>' + list.length + '</span></h3><p class="muted">' + CAT_NOTE[k] + '</p><ol>' +
       list.map(x => '<li class="dc ' + k + '">' + (x.title ? '<b>' + esc(x.title) + '</b>' : '') + '<span class="dq">' + esc(x.q) + '</span>' + (k === 'e' || k === 'a' ? '' : '<span class="dh">' + heat(x.heat) + '<em>' + x.heat + '/10</em></span>') + '</li>').join('') + '</ol></div>').join('') + '</section>';
 }
