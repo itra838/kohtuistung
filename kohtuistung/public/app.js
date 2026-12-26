@@ -205,7 +205,7 @@ const GUIDE = [
   ['Lõpp', 'Selguvad Õhtu Süüdlane, Kõige veenvam ja Õhtu au.'],
 ];
 let DECK = null;
-fetch('/cards.json').then(r => r.json()).then(d => { DECK = d; if (S && (!ME || S.phase === 'lobby')) render(); }).catch(() => {});
+fetch('/cards.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { DECK = d; if (S && (!ME || S.phase === 'lobby')) render(); }).catch(() => {});
 const CAT_NOTE = { m: 'Mida keegi möödunud aastal tegi.', u: 'Kes mida uuel aastal teeb.', s: 'Siin ja praegu, sellel peol.', y: 'Hullusaste 7–10. Tulevad mängu, kui hulluse liugur on vähemalt 7.', a: 'Kiitus rünnakute vahel. Austatu ei saa ülesannet.', e: 'Muudavad ühe kaardi reegleid.' };
 function deckList() {
   if (!DECK) return '';

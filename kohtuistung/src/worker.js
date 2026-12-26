@@ -26,7 +26,7 @@ export default {
       const cards = CARDS.slice().sort((a, b) => order.indexOf(a.cat) - order.indexOf(b.cat) || a.heat - b.heat || a.id - b.id)
         .map(c => ({ id: c.id, cat: c.cat, heat: c.heat, q: c.kind === 'confession' ? '„' + c.st + '“ ' + c.q : c.q, title: c.title || null, kind: c.kind || null, st: c.st || null, pq: c.pq || null }));
       const packages = PACKAGES.filter(p => p.list.length).map(p => ({ key: p.key, name: p.name, theme: p.theme, list: p.list, hard: p.hard }));
-      return new Response(JSON.stringify({ cats: CAT_NAMES, cards, packages }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+      return new Response(JSON.stringify({ cats: CAT_NAMES, cards, packages }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
     }
     if (url.pathname === '/pakk.json') { // kaardimängu segatud pakk: ?hullus=1–10&pikkus=30–150&n=3–15
       const num = (k, lo, hi, def) => { const v = parseInt(url.searchParams.get(k), 10); return Number.isFinite(v) ? Math.max(lo, Math.min(hi, v)) : def; };

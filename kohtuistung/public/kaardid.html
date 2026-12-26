@@ -67,7 +67,7 @@ function draw() {
 
 $('#chips').onclick = e => { const b = e.target.closest('button'); if (b) { cat = b.dataset.k; draw(); } };
 $('#heatIn').oninput = e => { maxHeat = +e.target.value; $('#heatVal').textContent = maxHeat; draw(); };
-fetch('/cards.json').then(r => r.json()).then(d => { D = d; draw(); }).catch(() => { $('#out').innerHTML = '<p class="empty">Kaarte ei õnnestunud laadida. Proovi lehte uuesti avada.</p>'; });
+fetch('/cards.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { D = d; draw(); }).catch(() => { $('#out').innerHTML = '<p class="empty">Kaarte ei õnnestunud laadida. Proovi lehte uuesti avada.</p>'; });
 </script>
 </body>
 </html>

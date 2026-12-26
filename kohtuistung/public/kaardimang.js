@@ -285,7 +285,7 @@ function quit() { stopClock(); release(); G = null; save(); home(); }
 
 document.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b && !b.disabled && !counting) ACT[b.dataset.act]?.(b.dataset.k, b); });
 
-fetch('/cards.json').then(r => r.json()).then(d => {
+fetch('/cards.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
   D = d; BY_ID = Object.fromEntries(d.cards.map(c => [c.id, c])); TASKS = taskCards(d);
   // telefon värskendas lehte: jätka samast kohast
   try { G = JSON.parse(sessionStorage.getItem(KEY)); } catch {}
