@@ -12,7 +12,6 @@ for (const [h, m, n] of [[1,30,3],[1,150,15],[3,90,5],[5,60,10],[6,90,10],[7,120
       if (!c.kind && c.cat !== 'a') { if (seen.has(e.id)) bad++; seen.add(e.id); }
       if (e.q) { if (seen.has(e.q)) bad++; seen.add(e.q); }
       if (!qc.kind && qc.cat !== 'a' && qc.heat > h) bad++;
-      if (c.kind === 'reverse' && (n > 8 || n < 3)) bad++;
     });
     if (r === 0) console.log(h, m, n, JSON.stringify(plan), deck.map(e => { const c = B[e.id]; return c.cat === 'a' ? 'A' : c.kind ? c.kind[0].toUpperCase() + (e.q ? B[e.q].heat : '') : c.heat; }).join(' '));
   }

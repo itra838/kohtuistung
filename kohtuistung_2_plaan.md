@@ -43,7 +43,6 @@ Erikaardid hoiavad mängu põnevana. Need jagatakse ühtlaselt kogu mängu peale
 - **Kaasosaline:** süüdistatav valib kaasosalise ja nad annavad ütluse koos.
 - **Ühine tunnistus:** kõik vastavad salaja jah või ei. Ekraanil on näha ainult jah-vastuste arv.
 - **Ristküsitlus:** kohtunik esitab ühele mängijale ühe ausa küsimuse.
-- **Tagurpidi kohus:** süüdi on see, kes sai kõige vähem hääli. Seda kaarti kasutatakse ainult kuni 8 mängijaga, sest suuremas seltskonnas läheks see loosimiseks.
 
 **Uus:**
 - **Kohtuniku küsimus:** kohtunik kirjutab ise küsimuse ja kõik hääletavad.

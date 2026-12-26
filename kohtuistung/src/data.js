@@ -6,16 +6,14 @@
 
 export const CARDS = [
   { id: 2, cat: 'u', heat: 1, q: 'Kes kaotab uuel aastal esimesena oma telefoni?' },
-  { id: 3, cat: 's', heat: 5, q: 'Kes on selles ruumis kõige parem suudleja?' },
+  { id: 3, cat: 's', heat: 5, q: 'Kes on arvatavasti siin ruumis parim suudleja?' },
   { id: 4, cat: 'm', heat: 2, q: 'Kellel oli möödunud aastal kõige jubedam pohmell?' },
   { id: 5, cat: 'm', heat: 4, q: 'Kes peeretas möödunud aastal kõige piinlikumal hetkel valjusti?' },
-  { id: 6, cat: 'u', heat: 2, q: 'Kes kihlub uuel aastal esimesena?' },
+  { id: 6, cat: 'u', heat: 2, q: 'Kes kihlub uuel aastal suure tõenäosusega?' },
   { id: 7, cat: 'm', heat: 1, q: 'Kes spämmis möödunud aastal grupivestlust kõige rohkem?' },
-  { id: 8, cat: 's', heat: 4, q: 'Kes flirtis möödunud aastal kõige rohkem?' },
   { id: 9, cat: 'u', heat: 3, q: 'Kes visatakse uuel aastal esimesena baarist välja?' },
   { id: 10, cat: 'm', heat: 4, q: 'Kes nuttis möödunud aastal kõige rumalama asja pärast?' },
   { id: 11, cat: 'm', heat: 2, q: 'Kes kukkus möödunud aastal kõige piinlikumalt avalikus kohas pikali?' },
-  { id: 13, cat: 'u', heat: 3, q: 'Kes saab uuel aastal võõrastelt kõige rohkem DM-e?' },
   { id: 14, cat: 's', heat: 3, q: 'Kes on hetkel kõige purjus?' },
   { id: 15, cat: 'm', heat: 5, q: 'Kes tegi möödunud aastal kõige hullema asja, millest tema vanemad kunagi teada ei saa?' },
   { id: 16, cat: 'y', heat: 8, q: 'Kes oleks kõige parem pornonäitleja?' },
@@ -26,41 +24,31 @@ export const CARDS = [
   { id: 21, cat: 'y', heat: 7, q: 'Kellel oli möödunud aastal kõige tegusam armuelu?' },
   { id: 22, cat: 'm', heat: 1, q: 'Kes lubas möödunud aastal kõige rohkem trenni teha ja käis seal kõige vähem?' },
   { id: 23, cat: 's', heat: 3, q: 'Kes oleks Las Vegase nädalavahetuseks kõige parem (ja kõige ohtlikum) kaaslane?' },
-  { id: 24, cat: 'u', heat: 4, q: 'Kes läheb uuel aastal esimesena oma exiga tagasi kokku?' },
   { id: 26, cat: 'm', heat: 3, q: 'Kelle möödunud aastast saaks kõige parema tõsielusaate?' },
   { id: 27, cat: 'm', heat: 2, q: 'Kes kurtis möödunud aastal kõige rohkem kõige üle?' },
   { id: 28, cat: 'u', heat: 1, q: 'Kes kolib uuel aastal esimesena teise linna või välismaale?' },
-  { id: 29, cat: 's', heat: 5, q: 'Kellel on kõige metsikum minevik, millest me midagi ei tea?' },
   { id: 30, cat: 'm', heat: 4, q: 'Kes stalkis möödunud aastal kõige rohkem oma exi sotsiaalmeediat?' },
   { id: 31, cat: 'u', heat: 3, q: 'Kes satub uuel aastal esimesena politseiga vestlema?' },
-  { id: 32, cat: 'y', heat: 9, q: 'Kes nägi möödunud aastal kõige kuumemat unenägu kellestki, kes on praegu siin ruumis?' },
   { id: 33, cat: 'm', heat: 1, q: 'Kes raiskas möödunud aastal kõige rohkem raha mõttetute asjade peale?' },
   { id: 34, cat: 's', heat: 1, q: 'Kes jääb täna esimesena magama?' },
-  { id: 35, cat: 'u', heat: 2, q: 'Kes saab uuel aastal esimesena lapsevanemaks?' },
+  { id: 35, cat: 'u', heat: 2, q: 'Kellel on kõige suurem tõenäosus saada uuel aastal lapsevanemaks?' },
   { id: 36, cat: 'y', heat: 7, q: 'Kelle pildigalerii vajab kõige rohkem salakausta?' },
-  { id: 39, cat: 'u', heat: 4, q: 'Kes jääb uuel aastal esimesena millegi keelatuga vahele?' },
   { id: 40, cat: 's', heat: 6, q: 'Kes jookseks kõige väiksema summa eest alasti ümber maja?' },
   { id: 41, cat: 'm', heat: 2, q: 'Kes vandus möödunud aastal kõige rohkem kordi, et ta enam kunagi ei joo?' },
-  { id: 42, cat: 'y', heat: 8, q: 'Kes oleks kõige parem seksiõpetaja?' },
+  { id: 42, cat: 'y', heat: 8, q: 'Kes oleks tõenäoliselt parim seksiõpetaja?' },
   { id: 43, cat: 'u', heat: 1, q: 'Kes teenib uuel aastal kõige rohkem raha?' },
   { id: 45, cat: 'm', heat: 2, q: 'Kellel oli möödunud aastal kõige piinlikum ekraaniaeg?' },
   { id: 46, cat: 'm', heat: 5, q: 'Kes oli möödunud aastal kõige suurem simp ehk kelgunöör?' },
   { id: 47, cat: 'u', heat: 2, q: 'Kes teeb endale uuel aastal kõige halvema tätoveeringu?' },
   { id: 48, cat: 'm', heat: 1, q: 'Kes jäi möödunud aastal kõige rohkem hiljaks?' },
   { id: 49, cat: 's', heat: 2, q: 'Kellest ei tohi mitte mingil juhul saada diktaatorit?' },
-  { id: 50, cat: 'm', heat: 6, q: 'Kellel oli möödunud aastal tõenäoliselt kõige hullem kohting, millest ta pole kellelegi rääkinud?' },
   { id: 51, cat: 'u', heat: 3, q: 'Kes kolib uuel aastal kellegagi kokku kõige kiiremini pärast tutvumist?' },
-  { id: 55, cat: 'm', heat: 3, q: 'Kelle möödunud aasta Spotify kokkuvõte oli kõige piinlikum?' },
   { id: 56, cat: 'u', heat: 1, q: 'Kes vahetab uuel aastal esimesena tööd?' },
-  { id: 57, cat: 'm', heat: 3, q: 'Kes tegi möödunud aastal kõige hullema impulsiivse otsuse?' },
-  { id: 59, cat: 'y', heat: 8, q: 'Kes väärib voodis näitlemise eest Oscarit?' },
   { id: 62, cat: 'y', heat: 7, q: 'Kes elas möödunud aastal kõige pühamat elu?' },
-  { id: 63, cat: 'u', heat: 4, q: 'Kes paneb uuel aastal toime kõige hullema tembu?' },
   { id: 65, cat: 'y', heat: 9, q: 'Kes meie seast on salaja (õigetes tingimustes) räigelt freaky?' },
   { id: 68, cat: 'u', heat: 1, q: 'Kes murrab uuel aastal oma uusaastalubaduse esimesena?' },
   { id: 69, cat: 'm', heat: 5, q: 'Kes nägi möödunud aastal punaseid lippe kõige sagedamini rohelistena?' },
-  { id: 70, cat: 's', heat: 6, q: 'Kes näeb täna kõige seksikam välja?' },
-  { id: 71, cat: 'y', heat: 9, q: 'Kellel on kõige kõrgem libiido?' },
+  { id: 70, cat: 's', heat: 6, q: 'Kes näeb täna kõige parem välja?' },
   { id: 73, cat: 'm', heat: 3, q: 'Kes jättis möödunud aastal pidudele kõige rohkem asju maha: telefoni, jope või mälu?' },
   { id: 74, cat: 'm', heat: 2, q: 'Kes lõpetas möödunud aastal kõige rohkem pidusid kebabiputka järjekorras?' },
   { id: 75, cat: 'm', heat: 5, q: 'Kes armus möödunud aastal kõige rohkem kordi „seekord päriselt“?' },
@@ -75,6 +63,7 @@ export const CARDS = [
   { id: 84, cat: 'y', heat: 7, q: 'Kes teeniks strippariõhtul kõige rohkem jootraha?' },
   { id: 85, cat: 'y', heat: 8, q: 'Kellega siit ruumist läheksid sa üksikule saarele, kui tagasipiletit ei antaks?' },
   { id: 86, cat: 'y', heat: 7, q: 'Kes on salaja kõige rohkem kellegi pärast patja nutnud, aga väidab, et tal on kõik hästi?' },
+  { id: 100, cat: 'y', heat: 7, q: 'Kes oleks siit toast parim meesstrippar?' },
   // aukaardid
   { id: 1, cat: 'a', heat: 1, q: 'Kes üllatas sind möödunud aastal heas mõttes kõige rohkem?' },
   { id: 44, cat: 'a', heat: 1, q: 'Kes teeb oma kallimale kõige romantilisemaid žeste?' },
@@ -82,7 +71,6 @@ export const CARDS = [
   { id: 54, cat: 'a', heat: 1, q: 'Kellel siit seltskonnast laseksid sa ennast avalikult esindada?' },
   { id: 61, cat: 'a', heat: 1, q: 'Kes tegi möödunud aastal kõige vägevama tagasituleku?' },
   { id: 64, cat: 'a', heat: 1, q: 'Keda siit seltskonnast usaldaksid sa oma eluga?' },
-  { id: 72, cat: 'a', heat: 1, q: 'Kes on see, ilma kelleta ükski pidu päriselt käima ei lähe?' },
   { id: 90, cat: 'a', heat: 1, q: 'Kellele helistaksid kell 3 öösel, kui oled hädas?' },
   { id: 91, cat: 'a', heat: 1, q: 'Kes oskab kõige paremini halva päeva heaks muuta?' },
   { id: 92, cat: 'a', heat: 1, q: 'Kes on möödunud aastaga inimesena kõige rohkem kasvanud?' },
@@ -97,9 +85,7 @@ export const CARDS = [
   { id: 12, cat: 'e', heat: 3, kind: 'judge', title: 'Kohtuniku otsus', q: 'Sel kaardil hääletust ei toimu. Kohtunik valib süüdistatava üksi ja põhjendab oma valikut valjult.', pq: 'Tõmba kohe uus küsimuskaart. Seekord näpuga ei näidata: kohtunik valib süüdistatava üksi ja põhjendab oma valikut valjult.' },
   { id: 25, cat: 'e', heat: 3, kind: 'accomplice', title: 'Kaasosaline', q: 'Süüdistatav valib endale kaasosalise. Nad annavad ütluse koos ja teevad ka ülesande koos.', pq: 'Tõmba kohe uus küsimuskaart. Süüdistatav valib endale kaasosalise. Nad annavad ütluse koos ja teevad ka ülesande koos.' },
   { id: 38, cat: 'e', heat: 4, kind: 'cross', title: 'Ristküsitlus', q: 'Viimati süüdi mõistetud mängija valib ühe mängija ja esitab talle ühe küsimuse. Vastus peab olema aus.', pq: 'Viimati süüdi mõistetud mängija valib ühe mängija ja esitab talle ühe küsimuse. Vastus peab olema aus. Kui süüdlast veel pole, küsib kohtunik.' },
-  { id: 52, cat: 'e', heat: 3, kind: 'reverse', title: 'Tagurpidi kohus', q: 'Sel kaardil saab süüdistatavaks see, kes saab kõige vähem hääli.', pq: 'Tõmba kohe uus küsimuskaart. Süüdistatavaks saab see, kelle peale näidatakse kõige vähem. Viigi korral valib kohtunik.' },
   { id: 87, cat: 'e', heat: 3, kind: 'custom', title: 'Kohtuniku küsimus', q: 'Kohtunik kirjutab oma telefonis küsimuse. Kõik hääletavad nagu tavaliselt.', pq: 'Kohtunik mõtleb ise küsimuse ja esitab selle valjult. Edasi käib kõik nagu tavaliselt.' },
-  { id: 67, cat: 'e', heat: 6, kind: 'confession', title: 'Ühine tunnistus', st: 'Möödunud aastal suudlesin ma kedagi, kes on praegu siin ruumis.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
   { id: 88, cat: 'e', heat: 2, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi unustanud kellegi siinoleva sünnipäeva.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
   { id: 89, cat: 'e', heat: 4, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi teeselnud haigust, et peolt ära jääda.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
 ];
@@ -219,19 +205,17 @@ export const PACKAGES = [
 ];
 
 // ---------- mängu plaan liugurite järgi ----------
-const MODS = ['judge', 'accomplice', 'reverse'];          // muudavad ühe küsimuse reegleid
+const MODS = ['judge', 'accomplice'];                     // muudavad ühe küsimuse reegleid
 export const cardMinutes = n => 2 + 0.05 * Math.max(1, n); // üks kohtuasi koos hääletuse, ütluse, žürii ja ülesandega
 export const HONOR_MIN = 1;                                 // aukaart on kiirem
 
 const regularPool = maxHeat => CARDS.filter(c => !c.kind && c.cat !== 'a' && c.heat <= maxHeat);
 const honorPool = () => CARDS.filter(c => c.cat === 'a');
-function specialPool(maxHeat, n) {
+function specialPool(maxHeat) {
   const out = [];
   for (const c of CARDS.filter(c => c.kind)) {
-    if (c.kind === 'reverse' && (n < 3 || n > 8)) continue; // suures seltskonnas läheks see loosimiseks
     if (c.kind === 'confession') { if (c.heat <= maxHeat) out.push(c); continue; }
-    out.push(c);
-    if (c.kind !== 'reverse') out.push(c); // üldised erikaardid võivad pikas mängus tulla kaks korda
+    out.push(c, c); // üldised erikaardid võivad pikas mängus tulla kaks korda
   }
   return out;
 }
@@ -240,7 +224,7 @@ function specialPool(maxHeat, n) {
 export function planGame(maxHeat, minutes, n) {
   maxHeat = Math.max(1, Math.min(10, Math.round(maxHeat)));
   const R = cardMinutes(n);
-  const A = regularPool(maxHeat).length, H = honorPool().length, S = specialPool(maxHeat, n).length;
+  const A = regularPool(maxHeat).length, H = honorPool().length, S = specialPool(maxHeat).length;
   let cards = Math.max(6, Math.round(minutes / ((3 * R + HONOR_MIN) / 4)));
   for (; cards > 4; cards--) {
     const honor = Math.min(H, Math.round(cards / 4));
@@ -259,7 +243,7 @@ export function buildDeck(rand = Math.random, maxHeat = 6, minutes = 90, n = 6) 
   const plan = planGame(maxHeat, minutes, n);
   const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // 1. tavalised kaardid: ühtlane valik üle hullusastmete, nii et kõige julgemad on sees
-  const spec = shuffle(specialPool(plan.maxHeat, n)).slice(0, plan.special);
+  const spec = shuffle(specialPool(plan.maxHeat)).slice(0, plan.special);
   const pool = shuffle(regularPool(plan.maxHeat)).sort((a, b) => a.heat - b.heat);
   let chosen;
   const need = Math.min(pool.length, plan.regular + spec.filter(c => MODS.includes(c.kind)).length);

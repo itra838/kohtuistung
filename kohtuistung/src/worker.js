@@ -11,7 +11,7 @@ const WRITE_MS = 60000;
 const MAX_PLAYERS = 15;
 const DEF_HEAT = 6, DEF_LEN = 90;
 const BY_ID = Object.fromEntries(CARDS.map(c => [c.id, c]));
-const MOD_KINDS = ['judge', 'accomplice', 'reverse'];
+const MOD_KINDS = ['judge', 'accomplice'];
 const FALLBACK_Q = 'Kes on täna õhtul kõige rohkem naernud?';
 
 export default {
@@ -54,7 +54,8 @@ export class Court extends DurableObject {
     super(ctx, env);
     ctx.blockConcurrencyWhile(async () => {
       const s = await ctx.storage.get('s');
-      this.s = s && s.v === 2 ? s : { ...fresh((s?.players || []).map(resetPlayer)), v: 2 }; // vana versiooni seis algab puhtalt
+      const known = s?.deck?.every(e => BY_ID[e.id] && (!e.q || BY_ID[e.q])); // pooleli mängus võib olla kaart, mis on vahepeal eemaldatud
+      this.s = s && s.v === 2 && known ? s : { ...fresh((s?.players || []).map(resetPlayer)), v: 2 }; // vana versiooni seis algab puhtalt
     });
   }
 
@@ -346,7 +347,7 @@ export class Court extends DurableObject {
       s.phase = 'honor';
       return;
     }
-    const target = mod === 'reverse' ? Math.min(...vals) : Math.max(...vals);
+    const target = Math.max(...vals);
     const cands = s.players.filter(p => tally[p.id] === target).map(p => p.id);
     if (cands.length === 1) return this.accuse(cands[0]);
     // viik: vastasseis

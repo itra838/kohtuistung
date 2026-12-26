@@ -248,7 +248,7 @@ function vVote() {
     return '<div class="stack screen">' + top + judgeLine('Kohtunik <b>' + nm(S.judge) + '</b> otsustab sel kaardil üksi.') +
       (isMe(S.judge) ? '<p class="lbl">Vali süüdistatav ja põhjenda valjult oma valikut</p>' + voteGrid(ids, ME.vote, 'vote', ex) : '<p class="muted center">Ootame kohtuniku otsust…</p>') + timerBar() + '</div>';
   }
-  const label = S.honor ? (ME.vote ? 'Hääl on antud. Kuni kõik on vastanud, võid seda muuta.' : 'Kellele kuulub au?') : (ME.vote ? 'Hääl on antud. Kuni kõik on vastanud, võid seda muuta.' : S.mod === 'reverse' ? 'Kes on süüdi? Seekord saab süüdistatavaks see, kes saab kõige vähem hääli.' : 'Kes on süüdi?');
+  const label = S.honor ? (ME.vote ? 'Hääl on antud. Kuni kõik on vastanud, võid seda muuta.' : 'Kellele kuulub au?') : (ME.vote ? 'Hääl on antud. Kuni kõik on vastanud, võid seda muuta.' : 'Kes on süüdi?');
   return '<div class="stack screen">' + top + judgeLine(isMe(S.judge) ? '<b>Sina oled kohtunik.</b> Loe küsimus valjult ette.' : 'Kohtunik <b>' + nm(S.judge) + '</b> loeb küsimuse ette.') +
     '<p class="lbl">' + label + '</p>' + voteGrid(ids, ME.vote, 'vote', ex) + progress('Hääletus') + '</div>';
 }
