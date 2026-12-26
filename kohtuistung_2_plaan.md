@@ -45,9 +45,8 @@ Erikaardid hoiavad mängu põnevana. Need jagatakse ühtlaselt kogu mängu peale
 - **Ristküsitlus:** kohtunik esitab ühele mängijale ühe ausa küsimuse.
 - **Tagurpidi kohus:** süüdi on see, kes sai kõige vähem hääli. Seda kaarti kasutatakse ainult kuni 8 mängijaga, sest suuremas seltskonnas läheks see loosimiseks.
 
-**Uued:**
+**Uus:**
 - **Kohtuniku küsimus:** kohtunik kirjutab ise küsimuse ja kõik hääletavad.
-- **Kiirmenetlus:** viis kiiret hääletust järjest, ilma ütlusteta.
 
 ## 6. Lõpp
 Kuvatakse **Õhtu Süüdlane**, **Kõige veenvam** ja kogu tulemuste tabel. Midagi ei salvestata.
