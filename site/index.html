@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kellakohus</title>
+<meta name="claude:search" content="Kellakohus on vanaastaõhtu seltskonnamäng täiskasvanutele: 71 küsimuskaarti stiilis kes kõige tõenäolisemalt, kus kõik osutavad korraga süüdlasele. Lehel saab kaarte telefonis ükshaaval keerata ja pakki segada, lugeda lihtsat reeglilehte ning printida kogu kaardipaki A4 lehtedele välja lõikamiseks. Veinipunasel taustal valged, korallid, mustad ja hõbedased kaardid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#3a0a18;--ink:#fff3f1;--soft:#f3c9cf;--wine:#4a0d22;--coral:#ff5d4a;--night:#1f0510;--silver:#d8d3da}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,72px)}
+h2{font-size:clamp(32px,4.4vw,48px);margin-bottom:18px}
+h3{font-size:24px;margin-bottom:8px}
+p{margin:0 0 10px}
+a{color:inherit}
+.nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:14px;font-weight:600}
+.nav a{text-decoration:none;border-bottom:2px solid var(--coral);padding-bottom:2px}
+.sub{color:var(--soft);font-size:17px;margin-top:10px}
+
+/* esimene ekraan */
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.stage{display:grid;justify-items:center;gap:16px}
+.stage .card{width:min(360px,84vw);cursor:pointer;box-shadow:0 24px 60px #0008}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
+button{font:600 16px Manrope,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.main{background:var(--coral);border-color:var(--coral);color:var(--night)}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.count{font-weight:800;min-width:70px;text-align:center}
+.hint{color:var(--soft);font-size:14px;text-align:center}
+
+/* kaart */
+.card{container-type:inline-size;aspect-ratio:63/88;border-radius:14px;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.card .in{flex:1;display:flex;flex-direction:column;padding:8cqi 8cqi 7cqi}
+.card header{display:flex;justify-content:space-between;align-items:baseline;font-weight:800;font-size:4.6cqi}
+.card header b{font-weight:800;opacity:.7}
+.card .q{flex:1;display:flex;flex-direction:column;justify-content:center;font-family:'DM Serif Display',Georgia,serif;font-size:9cqi;line-height:1.13}
+.card.long .q{font-size:7.6cqi}
+.card .q strong{font-size:12cqi;line-height:1;margin-bottom:4cqi;font-weight:400}
+.card .q small{font-family:Manrope,sans-serif;font-size:5cqi;line-height:1.4;font-weight:600}
+.card.xl .q small{font-size:4.4cqi}
+.card footer{display:flex;align-items:center;gap:3cqi;font-size:4cqi;font-weight:600;opacity:.8}
+.card footer span:last-child{margin-left:auto;text-align:right}
+.t-m{background:#fff;color:var(--wine)}
+.t-u{background:var(--coral);color:var(--night)}
+.t-s{background:var(--night);color:var(--ink);box-shadow:inset 0 0 0 1.5px #7a2a40}
+.t-s header span{color:var(--coral)}
+.t-y{background:#111;color:#fff}
+.t-y::before{content:'';height:6cqi;flex:none;background:repeating-linear-gradient(135deg,var(--coral) 0 4cqi,#111 4cqi 8cqi)}
+.t-y header span{color:var(--coral)}
+.t-e{background:var(--silver);color:var(--night)}
+.t-a{background:#fff;color:var(--wine);box-shadow:inset 0 0 0 3cqi #fff,inset 0 0 0 3.6cqi var(--coral)}
+
+/* reegelleht */
+.rules{background:#fff;color:#2a0613}
+.rules .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.lead{font-size:19px;max-width:60ch;margin-bottom:22px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.steps li>span{width:44px;height:44px;border-radius:50%;background:var(--wine);color:#fff;display:grid;place-items:center;font:20px 'DM Serif Display',serif}
+.steps b{display:block;font-size:17px}
+.kinds{display:grid;gap:10px;margin-bottom:24px}
+.kind{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:center}
+.kind i{width:34px;height:46px;border-radius:5px;display:block}
+.kind i.t-m{box-shadow:inset 0 0 0 1.5px #d9c3c8}
+.box{border-top:2px solid var(--wine);padding-top:14px;margin-top:18px}
+.box ul{margin:0;padding-left:20px}
+.box li{margin-bottom:6px}
+.callout{background:var(--coral);color:var(--night);border-radius:12px;padding:16px 18px;margin-top:22px;font-weight:600}
+
+/* pakk */
+.deckhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.deckhead p{color:var(--soft);max-width:56ch;margin:0}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.sheet{display:contents}
+footer.end{color:var(--soft);font-size:14px}
+
+.faq{background:var(--night)}
+.qa{display:grid;gap:10px;max-width:860px}
+.qa details{background:var(--wine);border-radius:12px;padding:0 18px}
+.qa summary{cursor:pointer;font-weight:800;font-size:17px;min-height:52px;display:flex;align-items:center;list-style:none;padding-block:12px}
+.qa summary::after{content:"+";margin-left:auto;padding-left:16px;font-size:24px;color:var(--coral)}
+.qa details[open] summary::after{content:"–"}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+.qa p{color:var(--soft);padding-bottom:16px;max-width:68ch}
+@media(max-width:820px){.top,.rules .grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.stage .card{transition:transform .15s}.stage .card:active{transform:scale(.98)}}
+
+@page{size:A4;margin:8mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body{background:#fff;color:#000}
+  .noprint{display:none!important}
+  .band{padding:0}
+  .rules{break-after:page;font-size:10.5pt}
+  .rules h2{font-size:28pt}
+  .deck{display:block}
+  .sheet{display:grid;grid-template-columns:repeat(3,63mm);grid-auto-rows:88mm;gap:2mm;justify-content:center;break-after:page}
+  .sheet:last-child{break-after:auto}
+  .card{width:63mm;height:88mm;border-radius:3mm;outline:.2mm dashed #999;outline-offset:.6mm;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<section class="band noprint" id="mangi">
+  <div class="wrap top">
+    <div>
+      <h1>Kellakohus</h1>
+      <p class="sub">Vanaastaõhtu seltskonnamäng 18+ · 71 kaarti · 10 amnestiat</p>
+      <p class="sub">Kohtunik hoiab telefoni, loeb kaardi ette ja annab telefoni edasi paremale naabrile. Kaardi puudutamine keerab ette järgmise.</p>
+      <nav class="nav"><a href="#reeglid">Reeglid</a><a href="#kkk">KKK</a><a href="#pakk">Kogu pakk ja printimine</a></nav>
+    </div>
+    <div class="stage">
+      <div id="cur"></div>
+      <div class="ctrl">
+        <button id="prev" aria-label="Eelmine kaart">←</button>
+        <span class="count" id="cnt">1 / 71</span>
+        <button id="next" class="main">Järgmine kaart</button>
+      </div>
+      <div class="ctrl"><button id="mix">Sega pakk</button><button id="reset">Algusesse</button></div>
+      <p class="hint">Nooleklahvid töötavad ka. Pakk on vaikimisi juba segatud.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band rules" id="reeglid">
+  <div class="wrap">
+    <h2>Kuidas Kellakohut mängida</h2>
+    <p class="lead">Seda lehte saab ühe minutiga ette lugeda. Mõte on lihtne: kõik on süüdi, küsimus on ainult selles, kes kõige rohkem.</p>
+    <div class="grid">
+      <div>
+        <ol class="steps">
+          <li><span>1</span><div><b>Valige esimene kohtunik.</b>Näiteks see, kes viimati pidust koju jõudis.</div></li>
+          <li><span>2</span><div><b>Kohtunik võtab paki pealt kaardi ja loeb selle valjult ette.</b>Mida dramaatilisemalt, seda parem.</div></li>
+          <li><span>3</span><div><b>Kõik ütlevad koos: „3, 2, 1, KOHUS!“</b>Ja osutavad samal hetkel näpuga sellele, kes nende arvates on süüdi. Endale osutada tohib, mõtlema jääda ei tohi.</div></li>
+          <li><span>4</span><div><b>Kõige rohkem näpunäiteid saanu on süüdi.</b>Ta joob lonksu ja võtab ühe korgi. Viigi korral otsustab kivi-paber-käärid.</div></li>
+          <li><span>5</span><div><b>Pakk liigub paremale.</b>Naaber on nüüd kohtunik ja loeb ette järgmise kaardi.</div></li>
+        </ol>
+        <div class="box">
+          <h3>Pääsemine</h3>
+          <ul>
+            <li><b>Amnestia.</b> Igaüks saab ühe amnestiakaardi. Kui selle lauale lööd, pääsed ühest karistusest.</li>
+            <li><b>Tõend.</b> Joomise asemel näita telefonist pilti, mis küsimusega seostub.</li>
+            <li><b>Kaitsekõne.</b> Sul on 30 sekundit. Kui seltskond plaksutab, oled vaba. Kui seltskond buuab, jood topelt.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3>Kaardid</h3>
+        <div class="kinds">
+          <div class="kind"><i class="t-m"></i><div><b>Möödunud aasta.</b> Kes mida tegi.</div></div>
+          <div class="kind"><i class="t-u"></i><div><b>Uus aasta.</b> Kes mida teeb.</div></div>
+          <div class="kind"><i class="t-s"></i><div><b>Südaöö.</b> Tänane õhtu ja siinne seltskond.</div></div>
+          <div class="kind"><i class="t-y"></i><div><b>Ülemkohus.</b> Kõige hullemad küsimused. Karistus on topeltlonks või aus jah/ei vastus, kas see käib sinu kohta.</div></div>
+          <div class="kind"><i class="t-e"></i><div><b>Erikaart.</b> Tee nii, nagu kaardil kirjas.</div></div>
+        </div>
+        <div class="box">
+          <h3>Mängu lõpp</h3>
+          <p>Kui pakk on läbi, loetakse korgid kokku. Kõige rohkem korke kogunud mängija on Õhtu Süüdlane ja ütleb tervitusmalja.</p>
+        </div>
+        <div class="callout">Vesi on samuti lonks ja keegi ei pea jooma. Mis kohtus juhtub, jääb kohtusse.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band faq noprint" id="kkk">
+  <div class="wrap">
+    <h2>Korduma kippuvad küsimused</h2>
+    <div class="qa">
+      <details><summary>Kes saab olla kohtunik?</summary><p>Kõik. Kohtuniku roll liigub iga kaardi järel koos telefoni või pakiga paremale naabrile, nii et iga mängija on õhtu jooksul mitu korda kohtunik.</p></details>
+      <details><summary>Kas kohtunik hääletab ka?</summary><p>Jah. Kohtunik osutab koos teistega ja võib ka ise süüdi jääda. Ainult erikaart „Kohtunik otsustab“ laseb tal ühe korra süüdlase üksi valida.</p></details>
+      <details><summary>Kas endale võib osutada?</summary><p>Võib. Ausus on kohtus alati hinnas.</p></details>
+      <details><summary>Mis saab viigi korral?</summary><p>Viigis olijad mängivad kivi-paber-käärid. Kaotaja on süüdi.</p></details>
+      <details><summary>Mis siis, kui keegi ei joo?</summary><p>Vesi, mahl või limonaad on samuti lonks. Joomise asemel võib alati valida ka tõendi (pilt telefonist) või 30-sekundilise kaitsekõne.</p></details>
+      <details><summary>Mis on Ülemkohtu kaardid?</summary><p>Mustad triibulised kaardid kõige hullemate küsimustega. Süüdlane valib topeltlonksu või ausa vastuse: ta ütleb ainult jah või ei, kas küsimus käib tema kohta. Pikemalt seletada ei pea.</p></details>
+      <details><summary>Mida erikaartidega teha?</summary><p>Hõbedastel kaartidel ei ole küsimust, vaid reegel, mis kehtib ainult ühe korra. Kohtunik loeb selle ette ja kohe võetakse järgmine kaart, mille puhul see reegel kehtib (või eelmise süüdlane teeb, mida kaart ütleb).</p></details>
+      <details><summary>Mis on amnestia?</summary><p>Iga mängija saab mängu alguses ühe amnestia. Kui see lauale lüüa, pääseb ühest karistusest, ka Ülemkohtus. Telefonis mängides öelge lihtsalt valjult „Amnestia!“ ja pidage meeles, kes selle juba ära kasutas.</p></details>
+      <details><summary>Kas küsimuse võib vahele jätta?</summary><p>Jah. Kui kaart selles seltskonnas üldse ei sobi, võib kohtunik selle vahele jätta ja järgmise võtta.</p></details>
+      <details><summary>Mitu mängijat on vaja ja kui kaua mäng kestab?</summary><p>Mängida saab alates neljast inimesest, kõige lõbusam on 6–12 mängijaga. Pakis on 71 kaarti. Kui iga kaart võtab umbes minuti, kulub kogu pakile umbes poolteist tundi.</p></details>
+      <details><summary>Kes võidab?</summary><p>Kui pakk on läbi, loetakse korgid kokku. Kõige rohkem korke kogunud mängija on Õhtu Süüdlane ja ütleb tervitusmalja. Kas see on võit või kaotus, otsustab igaüks ise.</p></details>
+      <details><summary>Kas telefon jätab meelde, kus pooleli jäime?</summary><p>Jah. Kui leht kogemata sulgub või uuesti laeb, avaneb samas telefonis sama kaart. „Sega pakk“ paneb kaardid uude järjekorda ja „Algusesse“ viib esimese kaardi juurde.</p></details>
+      <details><summary>Kuidas kaarte välja printida?</summary><p>Ava see leht arvutis ja vajuta Ctrl+P. Printeri seadetes lülita „Taustagraafika“ sisse, siis tulevad värvid välja. Esimesele lehele tuleb reegleleht, siis 9 lehte kaartidega. Lõika kaardid välja mööda punktiirjooni ja sega pakk käsitsi.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pakk">
+  <div class="wrap">
+    <div class="deckhead">
+      <h2>Kogu pakk</h2>
+      <p class="noprint">Printimiseks ava see leht arvutis ja vajuta Ctrl+P. Esimesel lehel on reeglid, siis 9 lehte kaartidega (9 kaarti lehel). Lõika kaardid välja mööda punktiirjooni. Printeri seadetes vali „Taustagraafika“ sisse, siis tulevad värvid välja.</p>
+    </div>
+    <div class="deck" id="deck"></div>
+  </div>
+</section>
+
+<section class="band noprint"><div class="wrap"><footer class="end">Kellakohus · head uut aastat</footer></div></section>
+
+<script>
+{
+const D=[
+['m','Kes üllatas möödunud aastal kõiki kõige rohkem?'],
+['u','Kes kaotab uuel aastal esimesena oma telefoni?'],
+['s','Kes on selles ruumis kõige parem suudleja?'],
+['m','Kellel oli möödunud aastal kõige jubedam pohmell?'],
+['y','Kes peeretas möödunud aastal kõige piinlikumal hetkel valjusti?'],
+['u','Kes kihlub uuel aastal esimesena?'],
+['m','Kes spämmis möödunud aastal grupivestlust kõige rohkem?'],
+['s','Kes flirtis möödunud aastal kõige rohkem?'],
+['u','Kes visatakse uuel aastal esimesena baarist välja?'],
+['y','Kes nuttis möödunud aastal kõige rumalama asja pärast?'],
+['m','Kes kukkus möödunud aastal kõige piinlikumalt avalikus kohas pikali?'],
+['e','Järgmise kaardi puhul hääletust ei toimu. Kohtunik valib süüdlase üksi ja peab oma valikut põhjendama.','Kohtunik otsustab'],
+['u','Kes saab uuel aastal võõrastelt kõige rohkem DM-e?'],
+['s','Kes on hetkel kõige purjus?'],
+['m','Kes tegi möödunud aastal kõige hullema asja, millest tema vanemad kunagi teada ei saa?'],
+['y','Kes oleks kõige parem pornonäitleja?'],
+['s','Kellel on kõige müstilisem muusikamaitse?'],
+['m','Kes tekitas möödunud aastal kõige rohkem draamat?'],
+['s','Kes teeniks uuel aastal OnlyFansiga kõige rohkem?'],
+['u','Kes saadab uuel aastal esimesena kogemata ülemusele sõnumi, mis oli mõeldud kellelegi teisele?'],
+['y','Kellel oli möödunud aastal kõige tegusam armuelu?'],
+['m','Kes lubas möödunud aastal kõige rohkem trenni teha ja käis seal kõige vähem?'],
+['s','Kes oleks Las Vegase nädalavahetuseks kõige parem (ja kõige ohtlikum) kaaslane?'],
+['u','Kes läheb uuel aastal esimesena oma eksiga tagasi kokku?'],
+['e','Järgmise kaardi süüdlane valib endale kaaslase, kes joob koos temaga.','Kaasosaline'],
+['m','Kelle möödunud aastast saaks kõige parema tõsielusaate?'],
+['m','Kes kurtis möödunud aastal kõige rohkem kõige üle?'],
+['u','Kes kolib uuel aastal esimesena teise linna või välismaale?'],
+['s','Kellel on kõige metsikum minevik, millest me midagi ei tea?'],
+['m','Kes stalkis möödunud aastal kõige rohkem oma exi sotsiaalmeediat?'],
+['u','Kes satub uuel aastal esimesena politseiga vestlema?'],
+['y','Kes nägi möödunud aastal kõige kuumemat unenägu kellestki, kes on praegu siin ruumis?'],
+['m','Kes raiskas möödunud aastal kõige rohkem raha mõttetute asjade peale?'],
+['s','Kes jääb täna esimesena magama?'],
+['u','Kes saab uuel aastal esimesena lapsevanemaks?'],
+['y','Kelle pildigalerii vajab kõige rohkem salakausta?'],
+['m','Kes käis möödunud aastal kõige kahtlasematel kohtingutel?'],
+['e','Eelmise kaardi süüdlane esitab ühele mängijale ühe küsimuse. Vastus peab olema aus.','Ristküsitlus'],
+['u','Kes jääb uuel aastal esimesena millegi keelatuga vahele?'],
+['s','Kes jookseb uuel aastal kõige väiksema summa eest alasti ümber maja?'],
+['m','Kes vandus möödunud aastal kõige rohkem kordi, et ta enam kunagi ei joo?'],
+['y','Kes oleks kõige parem seksiõpetaja?'],
+['u','Kes teenib uuel aastal kõige rohkem raha?'],
+['s','Kes teeb uuel aastal kõige romantilisema žesti?'],
+['m','Kellel oli möödunud aastal kõige piinlikum ekraaniaeg?'],
+['y','Kes oli möödunud aastal kõige suurem simp ehk kelgunöör?'],
+['u','Kes teeb endale uuel aastal kõige halvema tätoveeringu?'],
+['m','Kes jäi möödunud aastal kõige rohkem hiljaks?'],
+['s','Kellest ei tohi mitte mingil juhul saada diktaatorit?'],
+['y','Kellel oli möödunud aastal kõige hullem kohting, millest ta pole kellelegi rääkinud?'],
+['u','Kes kolib uuel aastal kellegagi kokku kõige kiiremini pärast tutvumist?'],
+['e','Järgmise kaardi puhul saab karistuse see, kes sai kõige vähem näpunäiteid.','Tagurpidi kohus'],
+['s','Sul on pöörane reisiplaan. Kes tuleb esimese kutse peale ilma detaile küsimata meeleldi kaasa?'],
+['s','Kellel siit seltskonnast laseksid sa ennast avalikult esindada?'],
+['y','Kelle möödunud aasta Spotify kokkuvõte oli kõige piinlikum?'],
+['u','Kes vahetab uuel aastal esimesena tööd?'],
+['m','Kes tegi möödunud aastal kõige hullema impulsiivse otsuse?'],
+['s','Kelle brauseri ajalugu vajab kõige kiiremini kustutamist?'],
+['y','Kes väärib voodis näitlemise eest Oscarit?'],
+['s','Kes on selles ruumis kõige salapärasem tegelane?'],
+['m','Kellel oli möödunud aastal kõige suurem comeback?'],
+['y','Kes elas möödunud aastal kõige pühamat elu?'],
+['u','Kes teeb uuel aastal kõige hullema teo?'],
+['s','Keda siit usaldaksid sa oma eluga?'],
+['y','Kes meie seast on salaja (õigetes tingimustes) räigelt freaky?'],
+['m','Kes murdis möödunud aastal tõenäoliselt oma uusaastalubaduse kõige kiiremini?'],
+['e','Kõik sulgevad silmad. Kohtunik loeb: „Möödunud aastal suudlesin ma kedagi, kes on praegu siin ruumis.“ Kelle kohta see kehtib, tõstab käe. Kohtunik ütleb ainult, mitu kätt tõusis. Siis osutavad kõik sellele, kes kõige tõenäolisemalt käe tõstis.','Ühine tunnistus'],
+['u','Kes murrab oma uusaastalubaduse esimesena?'],
+['y','Kes nägi möödunud aastal punaseid lippe kõige sagedamini rohelistena?'],
+['s','Kes näeb täna kõige seksikam välja?'],
+['y','Kellel on kõige kõrgem libiido?']
+];
+const N={m:'Möödunud aasta',u:'Uus aasta',s:'Südaöö',y:'Ülemkohus',e:'Erikaart',a:'Amnestia'};
+const T=D.length;
+const card=(c,n)=>{
+  const[t,q,title]=c;
+  if(t==='a')return `<article class="card t-a xl"><div class="in"><header><span>Amnestia</span><b>1×</b></header><div class="q"><strong>Amnestia</strong><small>Löö see kaart lauale ja pääsed ühest karistusest. Kehtib üks kord ja ka Ülemkohtus.</small></div><footer><span>Kellakohus</span><span>vabaks!</span></footer></div></article>`;
+  const long=q.length>95?' long':'';
+  const body=t==='e'?`<strong>${title}</strong><small>${q}</small>`:q;
+  const foot=t==='y'?'topeltlonks või aus jah/ei':t==='e'?'erikaart':'karistus: lonks';
+  return `<article class="card t-${t}${t==='e'&&q.length>140?' xl':''}${t!=='e'?long:''}"><div class="in"><header><span>${N[t]}</span><b>${n}</b></header><div class="q">${body}</div><footer><span>Kellakohus</span><span>${foot}</span></footer></div></article>`;
+};
+const all=D.map((c,i)=>card(c,i+1)).concat(Array.from({length:10},()=>card(['a'],0)));
+let html='';for(let i=0;i<all.length;i+=9)html+=`<div class="sheet">${all.slice(i,i+9).join('')}</div>`;
+document.getElementById('deck').innerHTML=html;
+
+const $=id=>document.getElementById(id);
+let st={o:D.map((_,i)=>i),i:0};
+const show=()=>{const k=st.o[st.i];try{localStorage.setItem('kellakohus',JSON.stringify(st))}catch(e){}$('cur').innerHTML=card(D[k],k+1);$('cnt').textContent=(st.i+1)+' / '+T;$('prev').disabled=st.i===0;$('next').textContent=st.i===T-1?'Pakk on läbi':'Järgmine kaart'};
+const go=d=>{st.i=Math.max(0,Math.min(T-1,st.i+d));show()};
+const load=()=>{try{return JSON.parse(localStorage.getItem('kellakohus'))||{}}catch(e){return {}}};
+const start=d=>{if(!(d&&Array.isArray(d.o)))d=load();if(d&&Array.isArray(d.o)&&d.o.length===T)st={o:d.o,i:Math.max(0,Math.min(T-1,d.i|0))};show()};
+$('next').onclick=()=>go(1);
+$('prev').onclick=()=>go(-1);
+$('cur').onclick=()=>go(1);
+$('mix').onclick=()=>{const o=st.o.slice();for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}st={o,i:0};show()};
+$('reset').onclick=()=>{st.i=0;show()};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+window.claude?.hot?.snapshot?.(()=>st);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
