@@ -5,7 +5,7 @@ const $ = s => document.querySelector(s);
 const app = $('#app'), nav = $('#nav');
 const PART = 20, TIE = 15; // sekundit: ütluse kumbki osa ja viigi kõne
 const KEY = 'kohtuistung-kaardimang';
-const MODS = ['judge', 'accomplice', 'reverse'];
+const MODS = ['judge', 'accomplice'];
 const PKGS = [['sega', 'Kõik läbisegi'], ['drama', 'Draamakool'], ['rahvus', 'Rahvuslik kohus'], ['keha', 'Füüsiline kohus'], ['seltskond', 'Seltskonnakohus']];
 
 let D, BY_ID, TASKS;
@@ -47,7 +47,7 @@ const slider = (id, name, val, min, max, step, cls = '') => '<div class="rida"><
 function home() {
   document.body.classList.remove('mang');
   nav.innerHTML = '<a href="/kaardid">Kõik kaardid</a>';
-  const fan = [BY_ID[49], BY_ID[99], BY_ID[59], TASKS.find(t => t.id === 'keha-2')];
+  const fan = [BY_ID[49], BY_ID[99], BY_ID[62], TASKS.find(t => t.id === 'keha-2')];
   app.innerHTML = '<h1 class="big">Kaardimäng</h1><p class="lead">Sama kohus, aga igaühel oma telefoni pole vaja. Üks loeb ette, teised näitavad näpuga.</p>' +
     '<div class="fan" aria-hidden="true">' + fan.map(front).join('') + '</div>' +
     '<div class="valik"><button data-act="tab" data-k="pakk" class="' + (tab === 'pakk' ? 'on' : '') + '" aria-pressed="' + (tab === 'pakk') + '"><b>Digitaalne pakk</b><small>Üks telefon segab ja jagab kaardid.</small></button>' +
@@ -203,8 +203,7 @@ function view() {
       if (kind === 'judge') return { card: q, say: '<span><b>Kohtuniku otsus:</b> kohtunik valib süüdistatava üksi ja põhjendab valikut valjult.</span>', act: btn('ytlus', 'Süüdistatav on valitud') };
       return {
         card: sp && !MODS.includes(kind) ? sp : q,
-        say: kind === 'reverse' ? '<span><b>Tagurpidi kohus:</b> süüdistatav on see, kelle peale näidatakse kõige vähem.</span>'
-          : kind === 'accomplice' ? '<span><b>Kaasosaline:</b> süüdistatav valib endale kaaslase ja nad teevad kõik koos.</span>'
+        say: kind === 'accomplice' ? '<span><b>Kaasosaline:</b> süüdistatav valib endale kaaslase ja nad teevad kõik koos.</span>'
           : kind === 'confession' ? 'Kõigepealt käed, silmad kinni. Siis loe kolmeni ja näidake.'
           : honor ? 'Loe ette. Kes siit seltskonnast väärib kiitust?' : 'Loe ette. Kolme peale näitavad kõik näpuga.',
         act: btn('loe', 'Loe kolmeni') + '<div class="vaike">' + btn('edasi', 'Jäta see kaart vahele', 'ghost') + '</div>',
@@ -213,8 +212,8 @@ function view() {
       const card = sp && !MODS.includes(kind) ? sp : q;
       if (honor) return { card, say: '<span><b>Enim näppe saanu on austatud.</b> Kes tahab, ütleb ühe lausega, miks.</span>', act: btn('au', 'Aplaus! Järgmine kaart') };
       return {
-        card, say: kind === 'reverse' ? '<span>Kelle peale näidati <b>kõige vähem</b>? Viigi korral valib kohtunik.</span>' : '<span>Kelle peale näidati <b>kõige rohkem</b>?</span>',
-        act: btn('ytlus', 'Süüdistatav on selge') + '<div class="vaike">' + (kind === 'reverse' ? '' : btn('viik', 'Jäi viiki', 'ghost')) + btn('loe', 'Loe uuesti', 'ghost') + '</div>',
+        card, say: '<span>Kelle peale näidati <b>kõige rohkem</b>?</span>',
+        act: btn('ytlus', 'Süüdistatav on selge') + '<div class="vaike">' + btn('viik', 'Jäi viiki', 'ghost') + btn('loe', 'Loe uuesti', 'ghost') + '</div>',
       };
     }
     case 'viik': return { card: q, say: '<span><b>Viik!</b> Igaüks räägib oma kaitseks ' + TIE + ' sekundit. Siis näidake uuesti, kes neist on süüdi.</span>', clock: true, act: '<div class="kaks">' + btn('viigikell', 'Uus kõneleja', 'sec') + btn('viigiloe', 'Loe kolmeni') + '</div>' };
