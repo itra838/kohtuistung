@@ -48,8 +48,24 @@ Erikaardid hoiavad mängu põnevana. Need jagatakse ühtlaselt kogu mängu peale
 **Uus:**
 - **Kohtuniku küsimus:** kohtunik kirjutab ise küsimuse ja kõik hääletavad.
 
+## 5b. Aukaardid: kiitus rünnakute vahel
+Pärast iga raskemat kaarti tuleb aeg-ajalt **aukaart**. See on positiivne küsimus, näiteks:
+- *„Kellele helistaksid kell 3 öösel, kui oled hädas?“*
+- *„Kes teeb igast õhtust parema?“*
+- *„Kelle nõu sa päriselt usaldad?“*
+
+Hääletamine käib samamoodi, aga tulemus kuulutatakse välja kuldse ekraani ja aplausiga. Süüdistatava asemel on **austatud**.
+- Ütlust ja ülesannet ei ole. Need, kes tema poolt hääletasid, võivad soovi korral öelda ühe lause, miks nad nii hääletasid.
+- Austatust saab järgmise kaardi kohtunik ja lõputabelis on tal kirjas oma auavaldused.
+- Aukaarte on umbes iga 3–4 kaardi järel. Need tulevad eriti pärast kõrge hullusega kaarti, et pinge vahepeal alla tuleks.
+
+## 5c. Mängutunne (ei lisa samme)
+- **Elav hääletusriba:** ekraanil on näha, mitu inimest on hääletanud (nt „6/9“), ja nende nimed, kes veel mõtlevad.
+- **Ülesanderatas:** süüdimõistetu ülesanne loositakse paketist keerleva rattaga.
+- **Haamrilöök ja heli:** otsusel kõlab kohtuhaamer, õigeksmõistmisel lendab konfetti. Telefon vibreerib, kui sind süüdistatakse (ainult Androidis). Helil on vaigistusnupp.
+
 ## 6. Lõpp
-Kuvatakse **Õhtu Süüdlane**, **Kõige veenvam** ja kogu tulemuste tabel. Midagi ei salvestata.
+Kuvatakse **Õhtu Süüdlane**, **Kõige veenvam**, **Õhtu au** (kõige rohkem auavaldusi) ja kogu tulemuste tabel. Midagi ei salvestata.
 
 ## 7. Suuruse järgi
 - **3–4 mängijat:** žüriis on 2–3 inimest. Võrdsete häälte korral mõistetakse süüdistatav õigeks, nii et ka väikeses seltskonnas on mõtet end kaitsta.
