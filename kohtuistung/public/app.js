@@ -143,7 +143,7 @@ const buzz = p => { try { navigator.vibrate && navigator.vibrate(p); } catch (e)
 function confetti(gold) {
   if (!MOTION) return;
   const box = document.createElement('div'); box.className = 'confetti'; box.setAttribute('aria-hidden', 'true');
-  const cols = gold ? ['#ffc93c', '#ffe7a3', '#fff', '#e0a100'] : ['#ffc93c', '#9fc0ff', '#ff9aa6', '#7fe0b4', '#fff', '#d6b8ff'];
+  const cols = gold ? ['#ffc93c', '#ffe7a3', '#1440a8', '#e0a100'] : ['#ffc93c', '#9fc0ff', '#ff9aa6', '#7fe0b4', '#1440a8', '#d6b8ff'];
   for (let i = 0; i < 80; i++) {
     const e = document.createElement('i');
     e.style.cssText = 'left:' + Math.random() * 100 + '%;background:' + cols[i % cols.length] + ';animation-delay:' + Math.random() * .5 + 's;animation-duration:' + (1.8 + Math.random() * 1.4) + 's;--r:' + (Math.random() * 720 - 360) + 'deg;--x:' + (Math.random() * 120 - 60) + 'px';
@@ -209,7 +209,7 @@ const CAT_NOTE = { m: 'Mida keegi möödunud aastal tegi.', u: 'Kes mida uuel aa
 function deckList() {
   if (!DECK) return '';
   const groups = Object.keys(DECK.cats).map(k => [k, DECK.cards.filter(x => x.cat === k)]).filter(g => g[1].length);
-  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena. <a href="/kaardid" style="color:var(--gold);font-weight:700">Ava kaardid eraldi lehel ja prindi</a>.</p>' +
+  return '<section class="deck"><h2>Kõik kaardid</h2><p class="muted">Pakis on ' + DECK.cards.length + ' kaarti. Mäng valib nende seast hulluse ja pikkuse järgi sobivad. Hullusaste tõuseb lainetena. <a href="/kaardid">Ava kaardid eraldi lehel ja prindi</a>.</p>' +
     groups.map(([k, list]) => '<div class="dgroup"><h3>' + esc(DECK.cats[k]) + ' <span>' + list.length + '</span></h3><p class="muted">' + CAT_NOTE[k] + '</p><ol>' +
       list.map(x => '<li class="dc ' + k + '">' + (x.title ? '<b>' + esc(x.title) + '</b>' : '') + '<span class="dq">' + esc(x.q) + '</span>' + (k === 'e' || k === 'a' ? '' : '<span class="dh">' + heat(x.heat) + '<em>' + x.heat + '/10</em></span>') + '</li>').join('') + '</ol></div>').join('') + '</section>';
 }
