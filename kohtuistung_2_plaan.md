@@ -70,7 +70,7 @@ Kuvatakse **Õhtu Süüdlane**, **Kõige veenvam**, **Õhtu au** (kõige rohkem 
 ## 7. Suuruse järgi
 - **3–4 mängijat:** žüriis on 2–3 inimest. Võrdsete häälte korral mõistetakse süüdistatav õigeks, nii et ka väikeses seltskonnas on mõtet end kaitsta.
 - **10–15 mängijat:** hääletus on samasugune, ainult ühe kaardi peale kulub rohkem aega. Liugur arvestab sellega.
-- **Kohtunik:** iga kaardi kohtunik on keegi, keda teema kõige vähem puudutab. Kui kedagi õigeks ei mõisteta, liigub kohtuniku roll järgmisele mängijale.
+- **Kohtunik:** õigeks mõistetu või austatu on järgmise kaardi kohtunik. Muul juhul valib äpp kohtunikuks mängija, keda teema seni kõige vähem puudutanud on.
 
 ## Eemaldatakse
-Kohtu vaheaeg, ennustuste salvestamine ja mullused ennustused, prokurör, kaitsja, apellatsioon ning amnestia, tõend ja kaitsekõne. Viimased kolm asendab ütluse kaitseosa.
+Kohtu vaheaeg, ennustuste salvestamine ja mullused ennustused, prokurör, kaitsja, apellatsioon, paljastused ning amnestia, tõend ja kaitsekõne. Viimased kolm asendab ütluse kaitseosa.

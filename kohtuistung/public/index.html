@@ -197,6 +197,75 @@ dialog .lbl{color:var(--blue)}
 .revealbox p{color:#c9cfe2}.revealbox b{color:var(--gold)}
 .toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--gold);color:var(--ink);font-weight:700;padding:12px 18px;border-radius:16px;font-size:15px;max-width:90vw;z-index:20;box-shadow:0 10px 30px #0006}
 @media (prefers-reduced-motion:no-preference){.screen{animation:in .4s var(--ease) both}@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}}
+
+/* 2.0 */
+.case.a{background:linear-gradient(160deg,#fff7dc,#ffe7a3);color:var(--ink);box-shadow:0 0 0 2px var(--gold),0 18px 40px #0005}
+.case.a .tag{background:var(--gold);color:var(--ink)}.case.a .head,.case.a .foot{color:#6b4e00}
+.cq2{font-size:15px;color:var(--sky);text-align:center}
+.live{display:grid;gap:8px}
+.prog b{color:var(--gold)}
+.vbar{height:14px;border-radius:7px;background:#ffffff1f;overflow:hidden}
+.vbar i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,var(--gold),#fff1c2);transition:width .5s var(--ease)}
+.wait{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;font-weight:700;color:var(--sky)}
+.wait span{display:inline-flex;align-items:center;gap:5px;background:#ffffff14;border-radius:999px;padding:3px 10px 3px 4px;color:var(--white)}
+.wait .av{width:20px;height:23px;font-size:10px;clip-path:path('M0 0H20V12C20 18 15 21 10 23C5 21 0 18 0 12Z')}
+@media (prefers-reduced-motion:no-preference){.wait span{animation:think 1.6s ease-in-out infinite}@keyframes think{50%{opacity:.55}}}
+.slide{background:#ffffff12;border-radius:24px;padding:16px 18px;display:grid;gap:10px}
+.slide .sh{display:flex;justify-content:space-between;align-items:baseline;font:800 22px/1 var(--f)}
+.slide .sh b{color:var(--gold);font-size:28px;font-variant-numeric:tabular-nums}
+.slide .sn{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--sky)}
+.slide .sn b{color:var(--white)}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;min-height:44px;padding:0;border-radius:0}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--gold),#ff9f2e,var(--red))}
+input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,var(--gold),#ff9f2e,var(--red))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:var(--white);box-shadow:0 0 0 4px var(--gold),0 4px 12px #0006}
+input[type=range]::-moz-range-thumb{width:30px;height:30px;border:0;border-radius:50%;background:var(--white);box-shadow:0 0 0 4px var(--gold),0 4px 12px #0006}
+input[data-cs=len]::-webkit-slider-runnable-track{background:linear-gradient(90deg,var(--sky),var(--blue-l))}
+input[data-cs=len]::-moz-range-track{background:linear-gradient(90deg,var(--sky),var(--blue-l))}
+.pv{background:var(--white);color:var(--ink);border-radius:20px;padding:14px 16px;display:grid;gap:4px}
+.pv .lbl{color:var(--blue)}.pv b{font-size:18px}.pv span:last-child:not(.lbl){font-size:13px;color:var(--mute)}
+.face{background:var(--night);border-radius:28px;padding:20px;display:grid;gap:14px;box-shadow:0 0 0 2px var(--red),0 18px 40px #0007}
+.face .doc,.verdict.acc .doc,.honor .doc{font-size:13px;font-weight:800;color:var(--red);font-variant-numeric:tabular-nums}
+.face .vs{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+.face .vs div{display:grid;justify-items:center;gap:6px;font-size:18px}
+.face .vs>span{font:800 22px/1 var(--f);color:var(--red)}
+.face .cq2{color:#c9cfe2}
+.verdict.acc{background:var(--night);color:var(--white);box-shadow:0 0 0 2px var(--gold),0 18px 40px #0007}
+.verdict.acc .doc{color:var(--gold)}.verdict.acc .av{--c:var(--gold);color:var(--ink)}.verdict.acc .cq2{text-align:left;color:#c9cfe2}
+.verdict h2 small{display:block;font-size:22px;letter-spacing:-.02em;margin-top:4px}
+.testi h2{font-size:30px;letter-spacing:-.03em}
+.steps{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:6px}
+.steps span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:800;background:#ffffff1f;color:var(--sky)}
+.steps span.on{background:var(--gold);color:var(--ink)}.steps span.done{background:var(--white);color:var(--ink)}
+.steps i{width:40px;height:3px;background:#ffffff33;border-radius:2px}
+.reel{background:var(--white);color:var(--ink);border-radius:22px;padding:14px 18px;display:grid;gap:8px}
+.reel .lbl{color:var(--blue)}.reel.hard{background:var(--night);color:var(--white);box-shadow:0 0 0 2px var(--red)}.reel.hard .lbl{color:var(--red)}
+.reel .win{height:84px;overflow:hidden;position:relative;-webkit-mask:linear-gradient(transparent,#000 25%,#000 75%,transparent);mask:linear-gradient(transparent,#000 25%,#000 75%,transparent)}
+.reel .strip div{height:84px;display:flex;align-items:center;font-size:18px;font-weight:700;line-height:1.25;overflow:hidden}
+.reel .strip{animation:spin 2.6s cubic-bezier(.12,.75,.2,1) both}
+@keyframes spin{from{transform:translateY(0)}to{transform:translateY(calc(var(--n) * -84px))}}
+@media (prefers-reduced-motion:no-preference){.land{animation:land .45s var(--ease) both}@keyframes land{0%{transform:scale(.9);opacity:0}60%{transform:scale(1.03)}100%{transform:none;opacity:1}}}
+.honor{background:radial-gradient(120% 90% at 50% 0%,#fff3c8,var(--gold) 70%);color:var(--ink);border-radius:28px;padding:22px 20px;display:grid;gap:12px;justify-items:center;text-align:center;position:relative;overflow:hidden;box-shadow:0 0 0 3px #fff6,0 18px 50px #ffc93c55}
+.honor .doc{color:#6b4e00;justify-self:start}
+.honor .who{display:flex;gap:8px}.honor .av{--c:var(--ink);color:var(--gold)}
+.honor h2{font:800 clamp(36px,11vw,54px)/.95 var(--f);letter-spacing:-.04em}
+.honor .cq{font-size:15px;color:#4a3800}
+.honor .stamp{background:var(--ink);color:var(--gold)}
+.honor .tally{width:100%;text-align:left}.honor .tally div:first-child span.b{background:var(--ink)}
+@media (prefers-reduced-motion:no-preference){.honor{animation:glow 2.4s ease-in-out infinite alternate}@keyframes glow{to{box-shadow:0 0 0 3px #fff9,0 18px 70px #ffc93c99}}}
+.award{display:flex;align-items:center;gap:14px;background:#ffffff14;border-radius:22px;padding:14px 16px}
+.award .who{display:flex;gap:4px}.award>div:last-child{display:grid;gap:2px}.award b{font-size:20px}.award small{color:var(--sky);font-size:14px}.award .lbl{color:var(--gold)}
+.board .bh{border:0;padding:0 0 2px;font-size:12px;color:var(--sky)}
+.board div{display:grid!important;grid-template-columns:34px 1fr 3em 3em 3em;text-align:center}
+.board .bh{grid-template-columns:34px 1fr 3em 3em 3em}
+.board div .nm{text-align:left}
+.board div b{font-size:18px}
+.confetti{position:fixed;inset:0;pointer-events:none;z-index:30;overflow:hidden}
+.confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:fall 2.4s cubic-bezier(.25,.6,.45,1) both}
+@keyframes fall{to{transform:translate(var(--x),105vh) rotate(var(--r))}}
+.bar .tools{display:flex;gap:0}
+.bar .who{white-space:nowrap}.bar .who .pos{display:block}
+.bar .ghost{padding:0 8px}
 </style>
 </head>
 <body>
@@ -204,7 +273,7 @@ dialog .lbl{color:var(--blue)}
   <svg class="emb" viewBox="0 0 60 72" aria-hidden="true"><path d="M2 2h56v38c0 17-14 26-28 30C16 66 2 57 2 40z" fill="#ffc93c" stroke="#fff" stroke-width="3"/><path d="M15 22l15-8 15 8M30 14v34M20 48h20" fill="none" stroke="#0b2a78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 34l6-12 6 12a6 6 0 0 1-12 0zM39 34l6-12 6 12a6 6 0 0 1-12 0z" fill="#0b2a78"/></svg>
   <span class="t">Kohtuistung</span>
   <span class="who" id="who"></span>
-  <button class="ghost" id="menuBtn" aria-label="Reeglid ja menüü">Reeglid</button>
+  <span class="tools"><button class="ghost" id="muteBtn" aria-pressed="false">Heli</button><button class="ghost" id="menuBtn" aria-label="Reeglid ja menüü">Reeglid</button></span>
 </header>
 <div class="conn" id="conn" hidden>Ühendus kohtusaaliga katkes, ühendan uuesti…</div>
 <main id="app"><p class="muted center">Avan kohtusaali…</p></main>
@@ -212,15 +281,17 @@ dialog .lbl{color:var(--blue)}
 <dialog id="rules"><div class="in">
   <h2>Istungi kord</h2>
   <ul>
-    <li>Igal kaardil hääletavad kõik oma telefonis, kes on süüdi. Endale võib hääletada. Hääletus on anonüümne, ekraanil on näha ainult häälte arv.</li>
-    <li>Iga kaardi jaoks valib äpp <b>erapooletu kohtuniku</b>: mängija, kes on seda tüüpi kaartidel seni kõige vähem hääli saanud. Kohtunik loeb kaardi ette ja otsustab viigi korral.</li>
-    <li>Mängida saab ka üksi, näiteks mängu proovimiseks.</li>
-    <li>Hääletamiseks on 45 sekundit. Kes selle ajaga ei hääleta, jäetakse selle kaardi puhul vahele.</li>
-    <li>Istungi alguses hääletate <b>põhiseaduse</b>: mängu pikkuse (täismäng või lühem mäng) ja karistuspaketi. Süüdlane saab karistuse valitud paketist.</li>
-    <li><b>Ülemkohtu</b> kaardil (hullusaste 7–10) on karistuseks ülekuulamine: vasta jah või ei ja põhjenda vähemalt 30 sekundit. Selle asemel võib võtta paketist ühe topelt hullema karistuse.</li>
-    <li><b>Pääsemine:</b> amnestia (üks kord istungi jooksul), tõend (teised hääletavad, kas see läheb arvesse) või 30-sekundiline kaitsekõne. Kui kaitsekõne kukub läbi, tuleb topelt hullem karistus.</li>
-    <li><b>Paljastus:</b> selle saab süüdimõistmise eest Ülemkohtu kaardil või kolmanda süüdimõistmise eest, kokku kõige rohkem kaks istungi jooksul. Paljastust saab kasutada ainult süüdi mõistetud mängija ise, ainult oma süüdimõistmise kaardil ja alates 11. kaardist. Paljastus näitab kõigile, kes tema poolt hääletasid.</li>
-    <li>Kõige rohkem kordi süüdi mõistetud mängija on istungi lõpus <b>Õhtu Süüdlane</b>.</li>
+    <li>Mängida saab 3–15 inimesega. Proovimiseks saab mängida ka üksi.</li>
+    <li>Istungi alguses seab iga mängija kaks liugurit: <b>hullus</b> (1–10) ja <b>pikkus</b> (30–150 min). Arvesse läheb kõigi valikute mediaan ja selle järgi valib mäng kaardid. Lisaks hääletate ülesandepaketi üle.</li>
+    <li>Igal kaardil hääletavad kõik salaja, keda küsimus kõige paremini kirjeldab. Enda poolt hääletada ei saa. Ekraanil on näha ainult häälte arv.</li>
+    <li>Süüdistatav annab kaheosalise ütluse: 20 sekundit selle kohta, miks teised arvavad, et see on just tema, ja 20 sekundit enda kaitseks.</li>
+    <li>Siis otsustab žürii ehk kõik teised: kas ütlus veenis? Kui enamus ei veennud, saab süüdistatav ülesande. Kui enamus veenus või hääled jäid võrdseks, mõistetakse ta õigeks ja temast saab järgmise kaardi kohtunik.</li>
+    <li><b>Vastasseis:</b> kui mitu mängijat saab võrdselt hääli, räägib igaüks 15 sekundit ja kõik valivad, kes on süüdi.</li>
+    <li><b>Ülemkohus</b> (hullusaste 7–10): süüdistatav vastab ausalt jah või ei ja põhjendab. Kui teda süüdi mõistetakse, on ülesanne topelt hullem.</li>
+    <li><b>Aukaart</b> on positiivne küsimus. Enim hääli saanu on austatud: ütlust ega ülesannet pole.</li>
+    <li><b>Vaikimisõigus:</b> iga mängija saab ühe korra kaardi vahele jätta.</li>
+    <li>Ükski ülesanne ei jäta jälge: ei sõnumeid, postitusi, kõnesid ega joomist. Ülesanne tehakse kohe ära.</li>
+    <li>Lõpus selguvad <b>Õhtu Süüdlane</b>, <b>Kõige veenvam</b> ja <b>Õhtu au</b>.</li>
   </ul>
   <button class="pri" id="rulesClose">Selge</button>
   <button class="sec" id="endGame">Lõpeta istung ja alusta uut</button>
