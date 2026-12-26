@@ -8,17 +8,17 @@ import { CARDS, PACKAGES } from './kohtuistung/src/data.js';
 const DIR = process.argv[2] || 'node_modules/@phosphor-icons/core/assets/duotone';
 
 const QUESTIONS = {
-  2: 'device-mobile-slash', 3: 'heart', 4: 'pill', 5: 'wind', 6: 'sketch-logo', 7: 'chats-circle', 9: 'door-open',
-  10: 'smiley-sad', 11: 'bandaids', 14: 'martini', 15: 'folder-lock', 16: 'film-slate', 17: 'cassette-tape', 18: 'mask-sad',
+  3: 'heart', 5: 'wind', 6: 'sketch-logo', 7: 'chats-circle',
+  10: 'smiley-sad', 11: 'bandaids', 14: 'martini', 15: 'folder-lock', 17: 'cassette-tape', 18: 'mask-sad',
   19: 'money-wavy', 20: 'paper-plane-tilt', 21: 'bed', 22: 'barbell', 23: 'poker-chip', 26: 'television-simple',
   27: 'smiley-angry', 28: 'suitcase-rolling', 30: 'binoculars', 31: 'siren', 33: 'shopping-bag-open',
-  34: 'moon-stars', 35: 'baby-carriage', 36: 'lock-key', 40: 'house-line', 41: 'beer-bottle', 42: 'chalkboard-teacher',
-  43: 'coins', 45: 'device-mobile', 46: 'hand-heart', 47: 'anchor', 48: 'alarm', 49: 'crown', 51: 'key',
-  56: 'briefcase', 62: 'hands-praying', 65: 'mask-happy', 68: 'scroll', 69: 'flag', 70: 'sunglasses',
+  34: 'moon-stars', 35: 'baby-carriage', 36: 'lock-key', 41: 'beer-bottle', 42: 'chalkboard-teacher',
+  43: 'coins', 46: 'hand-heart', 47: 'anchor', 48: 'alarm', 49: 'crown', 51: 'key',
+  56: 'briefcase', 62: 'hands-praying', 65: 'mask-happy', 69: 'flag', 70: 'sunglasses',
   73: 'hoodie', 74: 'storefront', 75: 'heartbeat', 76: 'microphone', 77: 'invoice', 78: 'snowflake', 79: 'skull',
-  80: 'tree-evergreen', 81: 'baby', 82: 'detective', 83: 'brandy', 84: 'tip-jar', 85: 'island', 86: 'drop', 100: 'pants',
-  1: 'gift', 44: 'flower-tulip', 53: 'airplane-tilt', 54: 'microphone-stage', 61: 'rocket-launch', 64: 'parachute',
-  90: 'phone-call', 91: 'sun', 92: 'plant', 93: 'ear', 94: 'smiley', 95: 'eye', 96: 'graduation-cap', 97: 'shooting-star', 98: 'fingerprint',
+  80: 'tree-evergreen', 81: 'baby', 82: 'detective', 83: 'brandy', 85: 'island', 86: 'drop', 100: 'pants',
+  1: 'gift', 44: 'flower-tulip', 53: 'airplane-tilt', 54: 'microphone-stage', 61: 'rocket-launch',
+  90: 'phone-call', 91: 'sun', 92: 'plant', 94: 'smiley', 95: 'eye', 96: 'graduation-cap', 97: 'shooting-star', 98: 'fingerprint',
   99: 'person-arms-spread',
   12: 'gavel', 25: 'handshake', 38: 'question', 87: 'pencil-line', 88: 'cake', 89: 'thermometer-hot',
 };
