@@ -1,6 +1,8 @@
 // Kohtuistungi kaardid ja ülesandepaketid.
 // cat: m = möödunud aasta, u = uus aasta, s = südaöö, y = Ülemkohus (hullusaste 7–10), a = aukaart, e = erikaart.
 // heat = hullusaste 1–10. Aukaartidel hullusastet ei kuvata.
+// pq = erikaardi tekst kaardimängus (/kaardimang), kus igaühel oma telefoni pole.
+// Iga kaardi ja ülesande vapikujund on failis kaardi_ikoonid.mjs.
 
 export const CARDS = [
   { id: 2, cat: 'u', heat: 1, q: 'Kes kaotab uuel aastal esimesena oma telefoni?' },
@@ -92,14 +94,14 @@ export const CARDS = [
   { id: 98, cat: 'a', heat: 1, q: 'Kes on igas seltskonnas täpselt sama ehe inimene?' },
   { id: 99, cat: 'a', heat: 1, q: 'Kelle kallistus on kõige parem?' },
   // erikaardid
-  { id: 12, cat: 'e', heat: 3, kind: 'judge', title: 'Kohtuniku otsus', q: 'Sel kaardil hääletust ei toimu. Kohtunik valib süüdistatava üksi ja põhjendab oma valikut valjult.' },
-  { id: 25, cat: 'e', heat: 3, kind: 'accomplice', title: 'Kaasosaline', q: 'Süüdistatav valib endale kaasosalise. Nad annavad ütluse koos ja teevad ka ülesande koos.' },
-  { id: 38, cat: 'e', heat: 4, kind: 'cross', title: 'Ristküsitlus', q: 'Viimati süüdi mõistetud mängija valib ühe mängija ja esitab talle ühe küsimuse. Vastus peab olema aus.' },
-  { id: 52, cat: 'e', heat: 3, kind: 'reverse', title: 'Tagurpidi kohus', q: 'Sel kaardil saab süüdistatavaks see, kes saab kõige vähem hääli.' },
-  { id: 87, cat: 'e', heat: 3, kind: 'custom', title: 'Kohtuniku küsimus', q: 'Kohtunik kirjutab oma telefonis küsimuse. Kõik hääletavad nagu tavaliselt.' },
-  { id: 67, cat: 'e', heat: 6, kind: 'confession', title: 'Ühine tunnistus', st: 'Möödunud aastal suudlesin ma kedagi, kes on praegu siin ruumis.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?' },
-  { id: 88, cat: 'e', heat: 2, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi unustanud kellegi siinoleva sünnipäeva.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?' },
-  { id: 89, cat: 'e', heat: 4, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi teeselnud haigust, et peolt ära jääda.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?' },
+  { id: 12, cat: 'e', heat: 3, kind: 'judge', title: 'Kohtuniku otsus', q: 'Sel kaardil hääletust ei toimu. Kohtunik valib süüdistatava üksi ja põhjendab oma valikut valjult.', pq: 'Tõmba kohe uus küsimuskaart. Seekord näpuga ei näidata: kohtunik valib süüdistatava üksi ja põhjendab oma valikut valjult.' },
+  { id: 25, cat: 'e', heat: 3, kind: 'accomplice', title: 'Kaasosaline', q: 'Süüdistatav valib endale kaasosalise. Nad annavad ütluse koos ja teevad ka ülesande koos.', pq: 'Tõmba kohe uus küsimuskaart. Süüdistatav valib endale kaasosalise. Nad annavad ütluse koos ja teevad ka ülesande koos.' },
+  { id: 38, cat: 'e', heat: 4, kind: 'cross', title: 'Ristküsitlus', q: 'Viimati süüdi mõistetud mängija valib ühe mängija ja esitab talle ühe küsimuse. Vastus peab olema aus.', pq: 'Viimati süüdi mõistetud mängija valib ühe mängija ja esitab talle ühe küsimuse. Vastus peab olema aus. Kui süüdlast veel pole, küsib kohtunik.' },
+  { id: 52, cat: 'e', heat: 3, kind: 'reverse', title: 'Tagurpidi kohus', q: 'Sel kaardil saab süüdistatavaks see, kes saab kõige vähem hääli.', pq: 'Tõmba kohe uus küsimuskaart. Süüdistatavaks saab see, kelle peale näidatakse kõige vähem. Viigi korral valib kohtunik.' },
+  { id: 87, cat: 'e', heat: 3, kind: 'custom', title: 'Kohtuniku küsimus', q: 'Kohtunik kirjutab oma telefonis küsimuse. Kõik hääletavad nagu tavaliselt.', pq: 'Kohtunik mõtleb ise küsimuse ja esitab selle valjult. Edasi käib kõik nagu tavaliselt.' },
+  { id: 67, cat: 'e', heat: 6, kind: 'confession', title: 'Ühine tunnistus', st: 'Möödunud aastal suudlesin ma kedagi, kes on praegu siin ruumis.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
+  { id: 88, cat: 'e', heat: 2, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi unustanud kellegi siinoleva sünnipäeva.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
+  { id: 89, cat: 'e', heat: 4, kind: 'confession', title: 'Ühine tunnistus', st: 'Olen kunagi teeselnud haigust, et peolt ära jääda.', q: 'Kõik vastavad salaja jah või ei. Äpp näitab ainult jah-vastuste arvu. Seejärel hääletate, kes kõige tõenäolisemalt jah vastas.', ask: 'Kes vastas kõige tõenäolisemalt jah?', pq: 'Kõik sulgevad silmad. Kes vastab jah, tõstab käe. Kohtunik ütleb ainult käte arvu. Siis näitavad teised näpuga, kes kõige tõenäolisemalt jah vastas.' },
 ];
 
 export const CAT_NAMES = { m: 'Möödunud aasta', u: 'Uus aasta', s: 'Südaöö', y: 'Ülemkohus', a: 'Aukaart', e: 'Erikaart' };

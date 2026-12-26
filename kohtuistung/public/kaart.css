@@ -1,0 +1,86 @@
+/* Ühised toonid ja nupud lehtedele /kaardid ja /kaardimang */
+:root{color-scheme:light;--blue:#1440a8;--blue-d:#0b2a78;--blue-dd:#071d57;--sky:#bcd0ff;--gold:#ffc93c;--gold-d:#e0a100;--gold-l:#ffe7a3;--ink:#0a1433;--mute:#4d5a7c;--line:#d8e0f2;--mist:#eef2fb;--red:#ff4d5e;--red-d:#c4182c;--night:#0b0f1e;
+  --f:"Bricolage Grotesque",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:500 16px/1.45 var(--f);background:#fff;-webkit-tap-highlight-color:transparent}
+h1,h2,h3{margin:0;line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0}
+[hidden]{display:none!important}
+a{color:inherit}
+button,.btn{font:700 16px/1.1 var(--f);border:0;cursor:pointer;border-radius:999px;min-height:44px;padding:0 16px;background:var(--mist);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+button.on{background:var(--gold);box-shadow:none}
+button.pri,.btn.pri{background:var(--blue);color:#fff;box-shadow:0 4px 0 var(--blue-d);min-height:56px;font-size:18px;width:100%;transition:transform .15s var(--ease),box-shadow .15s}
+button.pri:active{transform:translateY(3px);box-shadow:0 1px 0 var(--blue-d)}
+.btn{display:grid;place-items:center;text-decoration:none;text-align:center}
+.btn.sec,button.sec{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue);min-height:52px;width:100%}
+button.ghost{background:none;box-shadow:none;color:var(--blue);padding:0 10px;font-size:15px}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top));position:sticky;top:0;z-index:5;background:#ffffffeb;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar svg{width:30px;height:36px;flex:none}
+.bar .t{font:800 21px/1 var(--f);letter-spacing:-.03em;text-decoration:none}
+.bar nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.bar nav a{color:var(--blue);font-weight:700;font-size:15px;text-decoration:none;padding:10px 6px}
+.big{font:800 clamp(42px,11vw,72px)/.95 var(--f);letter-spacing:-.04em}
+.lead{font-size:18px;color:var(--mute);max-width:46ch;margin-top:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;width:100%;margin:0;min-height:40px}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--trk,var(--sky))}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--trk,var(--sky))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px var(--thb,var(--blue))}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border:0;border-radius:50%;background:#fff;box-shadow:0 0 0 4px var(--thb,var(--blue))}
+input.heatr{--trk:linear-gradient(90deg,var(--gold),#ff9f2e,var(--red));--thb:var(--gold)}
+
+/* ---------- kaart: 63 × 88 mm. Kõik mõõdud on cqw-des, 1cqw = 1% kaardi laiusest ---------- */
+.kaart{container-type:inline-size;width:100%;aspect-ratio:63/88;position:relative;overflow:hidden;background:var(--bg,#fff);color:var(--fg,var(--ink));border-radius:4.8% / 3.4%;box-shadow:inset 0 0 0 1.5px var(--ed,var(--line)),0 6px 18px #0a14331a;display:flex;flex-direction:column;align-items:center;text-align:center;-webkit-print-color-adjust:exact;print-color-adjust:exact;
+  --f1:var(--blue);--f2:var(--blue-d);--fr:var(--blue-d);--i1:#fff;--i2:var(--gold);--lb:var(--blue)}
+.kaart>*{flex:none}
+.kaart .ylemine{align-self:stretch;display:flex;justify-content:space-between;gap:2cqw;margin:6.5cqw 7.5cqw 0;font:800 5.4cqw/1.1 var(--f);color:var(--lb);letter-spacing:-.01em}
+.kaart .kilp{width:49cqw;margin:4cqw 0 0;display:block;overflow:visible}
+.kaart .f1{fill:var(--f1)}.kaart .f2{fill:var(--f2)}.kaart .fr{fill:none;stroke:var(--fr);stroke-width:3;stroke-linejoin:round}
+.kaart .f2 .ln{fill:none;stroke:var(--f2);stroke-width:1.6}
+.kaart .ik{color:var(--i1);fill:currentColor}.kaart .ik .i2{fill:var(--i2)}
+.kaart .tekst{flex:1;display:grid;place-items:center;margin:3cqw 7cqw 0;font:800 9cqw/1.1 var(--f);letter-spacing:-.02em;text-wrap:balance}
+.kaart .q1{font-size:10.4cqw}.kaart .q2{font-size:9.2cqw}.kaart .q3{font-size:7.9cqw}.kaart .q4{font-size:7cqw}
+.kaart .ul{font-weight:700;line-height:1.16;letter-spacing:-.012em}
+.kaart .ul.q1{font-size:8.6cqw}.kaart .ul.q2{font-size:7.9cqw}.kaart .ul.q3{font-size:7.2cqw}.kaart .ul.q4{font-size:6.4cqw}
+.kaart .hullus{align-self:stretch;display:flex;align-items:center;gap:1cqw;margin:3cqw 7.5cqw 6cqw}
+.kaart .hullus i{flex:1;height:2.4cqw;border-radius:1.2cqw;background:var(--off,var(--line))}
+.kaart .hullus i.on{background:var(--gold)}.kaart .hullus i.h2.on{background:#ff9f2e}.kaart .hullus i.h3.on{background:var(--red)}
+.kaart .hullus b{font:800 6cqw/1 var(--f);margin-left:2cqw;min-width:3.6cqw;text-align:right;font-variant-numeric:tabular-nums}
+.kaart .alumine{margin:3cqw 7cqw 6cqw;font:700 5cqw/1 var(--f);color:var(--lb)}
+.kaart h3{font:800 10.5cqw/1 var(--f);letter-spacing:-.03em;margin:4cqw 6cqw 0}
+.kaart .juhis{flex:1;display:grid;place-items:center;margin:2cqw 7cqw 6cqw;font:600 6.1cqw/1.24 var(--f);text-wrap:pretty}
+.kaart .vaide{margin:3cqw 6cqw 0;font:800 6.9cqw/1.1 var(--f);letter-spacing:-.015em;text-wrap:balance}
+
+.kaart.u{--f1:var(--sky);--f2:#dbe6ff;--fr:var(--blue);--i1:var(--blue-d);--i2:var(--gold)}
+.kaart.s{--f1:var(--blue-dd);--f2:var(--gold);--fr:var(--blue-dd);--i1:var(--gold);--i2:#2c4a9a;--lb:var(--blue-dd)}
+.kaart.y{--bg:var(--night);--fg:#fff;--ed:var(--gold);--f1:#1b2238;--f2:var(--gold);--fr:var(--gold);--i1:var(--gold);--i2:var(--red-d);--lb:var(--gold);--off:#ffffff26}
+.kaart.a{--bg:#fff6d9;--ed:var(--gold);--f1:var(--gold);--f2:#ffdb7d;--fr:var(--gold-d);--i1:var(--ink);--i2:#fff;--lb:#6b4e00}
+.kaart.e{--bg:var(--gold);--ed:var(--gold);--f1:var(--ink);--f2:#1d2c5e;--fr:var(--ink);--i1:var(--gold);--i2:#4a5fa8;--lb:#4a3800}
+.kaart.e .kilp{width:39cqw;margin-top:3cqw}
+.kaart.tunnistus .kilp{width:31cqw}
+.kaart.tunnistus h3{margin-top:2.5cqw}
+.kaart.tunnistus .juhis{font-size:5.6cqw}
+.kaart.yl{--f1:#e5344a;--f2:#cf2239;--fr:#a81027;--i1:#fff;--i2:#ffb9c1;--lb:#b3142a}
+.kaart.topelt{--bg:var(--night);--fg:#fff;--ed:var(--red);--f1:#d3233a;--f2:#a81027;--fr:var(--red);--i1:#fff;--i2:var(--gold);--lb:#ff8b97}
+.kaart.vaikus{--bg:var(--mist);--ed:var(--sky);--f1:#fff;--fr:var(--blue);--i1:var(--blue);--i2:var(--sky)}
+.kaart.vaikus h3{font-size:12cqw}
+.kaart.reegel{--bg:var(--blue);--fg:#fff;--ed:var(--blue);--lb:var(--sky);align-items:stretch;text-align:left}
+.kaart.reegel h3{margin:4cqw 7.5cqw 0;font-size:11cqw}
+.kaart.reegel ol{flex:1;margin:4cqw 7cqw 6cqw;padding:0 0 0 5.5cqw;display:flex;flex-direction:column;justify-content:space-between;font:600 5.3cqw/1.2 var(--f)}
+.kaart.reegel li::marker{font-weight:800;color:var(--gold)}
+.kaart.oma .kilp{width:36cqw}
+.kaart .read{flex:1;align-self:stretch;margin:2cqw 9cqw 11cqw;display:flex;flex-direction:column;justify-content:space-between}
+.kaart .read i{flex:1;border-bottom:.5cqw solid var(--rj,#b9c5e2)}
+
+/* tagaküljed: igal pakil oma toon */
+.kaart.taga{--bg:var(--blue);--fg:#fff;--ed:var(--blue);justify-content:center;gap:5cqw;--p:%23ffffff}
+.kaart.taga .muster{position:absolute;inset:5cqw;border:.9cqw solid var(--rm,var(--gold));border-radius:3.5cqw;opacity:1;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 72'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.17' stroke-width='2.4'%3E%3Cpath d='M18 8h24v15c0 8-6 12-12 14-6-2-12-6-12-14z'/%3E%3Cpath d='M-12 44h24v15c0 8-6 12-12 14-6-2-12-6-12-14zM48 44h24v15c0 8-6 12-12 14-6-2-12-6-12-14z'/%3E%3C/g%3E%3C/svg%3E") center/14.6cqw auto}
+.kaart.taga .embleem{width:42cqw;position:relative}
+.kaart.taga .e1{fill:var(--gold);stroke:var(--bg);stroke-width:3}.kaart.taga .e2{fill:none;stroke:var(--em,var(--blue-d));stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.kaart.taga .e3{fill:var(--em,var(--blue-d))}
+.kaart.taga b{position:relative;font:800 9cqw/1 var(--f);letter-spacing:-.03em;background:var(--bg);padding:1.6cqw 3.5cqw 2.2cqw;border-radius:2cqw}
+.kaart.tagat{--bg:#d3233a;--ed:#d3233a;--em:#7d0a1c}
+.kaart.tagax{--bg:var(--night);--ed:var(--night);--rm:var(--red);--em:var(--night)}
+.kaart.tagar{--bg:var(--blue-dd);--ed:var(--blue-dd);--rm:var(--sky)}
